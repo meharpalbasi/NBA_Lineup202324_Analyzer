@@ -22,8 +22,8 @@
         <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     </dict>
 
-    <!-- 1st of every month at 14:00 local: the 08:00 Monday and Saturday jobs
-         have long finished by then. Runs on next wake if the mini was asleep. -->
+    <!-- 1st of every month at 14:00 local: the 08:00 daily and 09:00 Saturday
+         jobs have long finished by then. Runs on next wake if the mini was asleep. -->
     <key>StartCalendarInterval</key>
     <dict>
         <key>Day</key>

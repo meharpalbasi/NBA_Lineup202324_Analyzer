@@ -19,11 +19,10 @@
         <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     </dict>
 
-    <!-- Weekly: Mondays at 08:00 local. Runs on next wake if the mini was asleep. -->
+    <!-- Daily at 08:00 local: last night's games are final by then (the latest
+         West Coast tip ends around 06:00 UTC). Runs on next wake if the mini was asleep. -->
     <key>StartCalendarInterval</key>
     <dict>
-        <key>Weekday</key>
-        <integer>1</integer>
         <key>Hour</key>
         <integer>8</integer>
         <key>Minute</key>

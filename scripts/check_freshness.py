@@ -10,12 +10,13 @@ it reads nothing but two CSVs, so it runs anywhere:
 Rules, both driven by the schedule so the offseason, the All-Star break and
 the weeks before opening night never raise a false alarm:
 
-  1. Game logs (Monday supplementary job). Every regular-season or playoff
-     game played more than MAX_LAG_DAYS ago must be covered by
-     team_game_logs_<season>.csv. A missed Monday run fails here on Tuesday.
+  1. Game logs (daily supplementary job). Every regular-season or playoff
+     game played more than GAME_LOG_MAX_LAG_DAYS ago must be covered by
+     team_game_logs_<season>.csv. One missed run is forgiven; two in a row
+     fail here on the second day.
   2. Schedule (Saturday RAPM job, which refetches it). Games dated more than
-     MAX_LAG_DAYS ago must not still be marked unplayed. A missed Saturday run
-     fails here on Sunday. A few stragglers are tolerated, because a postponed
+     SCHEDULE_MAX_LAG_DAYS ago must not still be marked unplayed. A missed
+     Saturday run fails here on Sunday. A few stragglers are tolerated, because a postponed
      game can keep its old date for a while.
   3. From 1 November to 1 April both files must exist for the current season.
 
@@ -34,7 +35,8 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
-MAX_LAG_DAYS = 8
+GAME_LOG_MAX_LAG_DAYS = 2   # daily job: yesterday's games are in by 08:00
+SCHEDULE_MAX_LAG_DAYS = 8   # weekly job
 # team_game_logs carries exactly these two season types.
 LOGGED_STAGES = {"Regular Season", "Playoffs"}
 SCHEDULED_STAGES = {"Regular Season", "Play-In", "Playoffs"}
@@ -65,8 +67,10 @@ def check(today: dt.date) -> list[str]:
     start_year = int(season[:4])
     sched_path = DATA_DIR / f"schedule_{season}.csv"
     logs_path = DATA_DIR / f"team_game_logs_{season}.csv"
-    cutoff = today - dt.timedelta(days=MAX_LAG_DAYS)
-    print(f"Season {season}, today {today}, games on or before {cutoff} must be published.")
+    log_cutoff = today - dt.timedelta(days=GAME_LOG_MAX_LAG_DAYS)
+    sched_cutoff = today - dt.timedelta(days=SCHEDULE_MAX_LAG_DAYS)
+    print(f"Season {season}, today {today}. Game logs must cover {log_cutoff}; "
+          f"the schedule must be final through {sched_cutoff}.")
 
     missing = [p.name for p in (sched_path, logs_path) if not p.exists()]
     if missing:
@@ -87,13 +91,13 @@ def check(today: dt.date) -> list[str]:
     # 1. Games played long enough ago that are newer than anything in the logs.
     overdue = sorted(
         d for d, r in schedule
-        if r.get("STAGE") in LOGGED_STAGES and d <= cutoff and (latest_logged is None or d > latest_logged)
+        if r.get("STAGE") in LOGGED_STAGES and d <= log_cutoff and (latest_logged is None or d > latest_logged)
     )
     if overdue:
         problems.append(
             f"Game logs stop at {latest_logged or 'nothing'}, but {len(overdue)} scheduled games from "
-            f"{overdue[0]} to {overdue[-1]} are more than {MAX_LAG_DAYS} days old. "
-            "The Monday supplementary job (scripts/run_supplementary.sh) has not published."
+            f"{overdue[0]} to {overdue[-1]} are {GAME_LOG_MAX_LAG_DAYS} or more days old. "
+            "The daily supplementary job (scripts/run_supplementary.sh) has not published."
         )
 
     # 2. Old games the schedule still calls unplayed: the schedule is not being refetched.
@@ -103,8 +107,8 @@ def check(today: dt.date) -> list[str]:
         except ValueError:
             return False
 
-    stale = sorted(d for d, r in schedule if r.get("STAGE") in SCHEDULED_STAGES and d <= cutoff and unplayed(r))
-    print(f"Schedule lists {len(stale)} games on or before {cutoff} as unplayed.")
+    stale = sorted(d for d, r in schedule if r.get("STAGE") in SCHEDULED_STAGES and d <= sched_cutoff and unplayed(r))
+    print(f"Schedule lists {len(stale)} games on or before {sched_cutoff} as unplayed.")
     if len(stale) >= MAX_STALE_UNPLAYED:
         problems.append(
             f"The schedule still marks {len(stale)} games from {stale[0]} to {stale[-1]} as unplayed. "

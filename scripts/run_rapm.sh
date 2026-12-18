@@ -30,6 +30,21 @@ if [ ! -x "$PYTHON" ]; then
   exit 1
 fi
 
+# 0. The daily supplementary job starts an hour earlier and normally takes 20
+#    minutes. If it is still running, wait: this job reads the player stats it
+#    writes, and both push to main. One-directional (it never waits for us), so
+#    the two can't deadlock.
+waited=0
+while pgrep -f 'scripts/run_supplementary\.sh' >/dev/null; do
+  if [ "$waited" -ge 120 ]; then
+    echo "[$(ts)] Supplementary job still running after 2h — carrying on." >&2
+    break
+  fi
+  echo "[$(ts)] Supplementary job is running — waiting…"
+  sleep 60
+  waited=$((waited + 1))
+done
+
 # 1. Sync with remote first (the supplementary job also pushes to main).
 echo "[$(ts)] Syncing with origin/main…"
 git pull --rebase --autostash origin main
@@ -83,7 +98,8 @@ if git diff --staged --quiet; then
   echo "[$(ts)] No changes — RAPM already current."
 else
   git commit -m "data: refresh RAPM - $(date '+%Y-%m-%d')"
-  git push origin main
+  # Another job may have pushed while this one ran; rebase onto it and retry once.
+  git push origin main || { git pull --rebase --autostash origin main && git push origin main; }
   echo "[$(ts)] Pushed updated RAPM data."
 fi
 

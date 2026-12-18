@@ -5,7 +5,9 @@
 # them to GitHub.
 #
 # Designed for an always-on residential machine (e.g. a Mac mini) driven by
-# launchd. stats.nba.com blocks cloud/datacenter IPs, so this MUST run from a
+# launchd, daily at 08:00 (it was weekly until 2026-12; the site's numbers were
+# up to a week old). It commits nothing when the data hasn't changed, so the
+# offseason is free. stats.nba.com blocks cloud/datacenter IPs, so this MUST run from a
 # home IP — never from a cloud host.
 #
 # What it publishes:
@@ -74,7 +76,8 @@ if git diff --staged --quiet; then
   echo "[$(ts)] No changes — data already current."
 else
   git commit -m "data: refresh supplementary stats - $(date '+%Y-%m-%d')"
-  git push origin main
+  # Another job may have pushed while this one ran; rebase onto it and retry once.
+  git push origin main || { git pull --rebase --autostash origin main && git push origin main; }
   echo "[$(ts)] Pushed updated supplementary data."
 fi
 

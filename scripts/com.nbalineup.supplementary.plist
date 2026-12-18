@@ -20,12 +20,10 @@
         <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     </dict>
 
-    <!-- Weekly: Mondays at 08:00 local time. If the mini is asleep/off at that
-         moment, launchd runs the job as soon as it wakes. -->
+    <!-- Daily at 08:00 local time. If the machine is asleep at that moment,
+         launchd runs the job as soon as it wakes. -->
     <key>StartCalendarInterval</key>
     <dict>
-        <key>Weekday</key>
-        <integer>1</integer>
         <key>Hour</key>
         <integer>8</integer>
         <key>Minute</key>

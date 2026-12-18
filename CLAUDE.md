@@ -52,12 +52,12 @@ separate frontend repo [`meharpalbasi/nbalineup`](https://github.com/meharpalbas
 ```bash
 pip install -r requirements-pipeline.txt
 python -m pipeline.main --dry-run             # health check (NOT a bare curl)
-python -m pipeline.main --supplementary-only  # the weekly residential job (~220 calls)
+python -m pipeline.main --supplementary-only  # the daily residential job (~220 calls)
 python -m pipeline.main --legacy-lineups-only # the /dashboard 5-man file (~120 calls)
 python -m pipeline.main --rapm-only           # RAPM + re-export player_index (~1h)
 ```
 
-Publishers: `scripts/run_supplementary.sh` (Mac mini, weekly — supplementary +
+Publishers: `scripts/run_supplementary.sh` (Mac mini, daily — supplementary +
 the legacy 5-man file) and `scripts/run_rapm.sh` (RAPM, separate slower
 cadence), plus `scripts/run_lineups_full.sh` (monthly, the slim 2/3-man lineup
 files). A daily GitHub Action (`scripts/check_freshness.py`) fails when the
