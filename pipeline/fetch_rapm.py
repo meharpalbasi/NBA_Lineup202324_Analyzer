@@ -64,6 +64,7 @@ import numpy as np
 import pandas as pd
 
 from . import config
+from .season import cache_is_current
 
 logger = logging.getLogger("pipeline.fetch_rapm")
 
@@ -127,11 +128,26 @@ def _get_json(endpoint: str, params: Dict[str, Any]) -> Dict[str, Any]:
     raise RuntimeError(f"{endpoint} failed after {config.API_RETRIES} attempts: {last_exc}")
 
 
-def _cached(name: str, endpoint: str, params: Dict[str, Any]) -> Dict[str, Any]:
-    """Return cached raw JSON for ``name`` or fetch + persist it."""
+def _cached(
+    name: str,
+    endpoint: str,
+    params: Dict[str, Any],
+    season: Optional[str] = None,
+    max_age_hours: Optional[float] = None,
+) -> Dict[str, Any]:
+    """Return cached raw JSON for ``name`` or fetch + persist it.
+
+    A finished game's play-by-play never changes, so most entries are cached
+    for good. Pass ``season`` + ``max_age_hours`` for a response that grows
+    while the season is being played (the game list): it is then refetched
+    once it is older than that, until the season is over.
+    """
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     path = CACHE_DIR / f"{name}.json"
-    if path.exists():
+    reusable = path.exists() and (
+        season is None or max_age_hours is None or cache_is_current(path, season, max_age_hours)
+    )
+    if reusable:
         try:
             return json.loads(path.read_text())
         except Exception:
@@ -646,14 +662,26 @@ def _chemistry_table(
 # ---------------------------------------------------------------------------
 # Game-id enumeration + orchestration
 # ---------------------------------------------------------------------------
-def fetch_game_ids(season: str, season_type: str) -> List[str]:
-    """Final game ids for a season via LeagueGameLog (deduped, one per game)."""
-    data = _cached(
+# The season's game list grows every night. Cached for a few hours so the
+# several passes of one run share a single call, never from one run to the next.
+GAME_LOG_MAX_AGE_HOURS = 6
+
+
+def fetch_game_log(season: str, season_type: str) -> Dict[str, Any]:
+    """Raw LeagueGameLog (team rows) for a season: the list of games played so far."""
+    return _cached(
         f"schedule_{season}_{season_type.replace(' ', '')}",
         "leaguegamelog",
         {"Counter": 0, "Direction": "ASC", "LeagueID": "00", "PlayerOrTeam": "T",
          "Season": season, "SeasonType": season_type, "Sorter": "DATE"},
+        season=season,
+        max_age_hours=GAME_LOG_MAX_AGE_HOURS,
     )
+
+
+def fetch_game_ids(season: str, season_type: str) -> List[str]:
+    """Final game ids for a season via LeagueGameLog (deduped, one per game)."""
+    data = fetch_game_log(season, season_type)
     rs = data["resultSets"][0]
     headers = rs["headers"]
     gi = headers.index("GAME_ID")
