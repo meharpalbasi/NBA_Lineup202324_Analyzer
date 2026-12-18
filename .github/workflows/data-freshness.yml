@@ -1,0 +1,30 @@
+name: Data freshness
+
+# The Mac mini is the only machine that publishes data. If it stops (a power
+# cut leaves it at the FileVault login screen, a job starts failing, a push is
+# rejected), nothing else notices: the site just keeps serving old numbers.
+# This check fails when the published files fall behind the NBA schedule, and
+# GitHub emails the failure. See scripts/check_freshness.py for the rules.
+
+on:
+  schedule:
+    # Daily at 15:00 UTC, after the 08:00 London jobs have had time to finish.
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # data/ is several GB; fetch only the script and the two tables it reads.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/check_freshness.py
+            data/schedule_*.csv
+            data/team_game_logs_*.csv
+          sparse-checkout-cone-mode: false
+      - run: python3 scripts/check_freshness.py

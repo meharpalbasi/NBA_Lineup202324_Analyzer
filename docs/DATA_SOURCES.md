@@ -63,10 +63,18 @@ needs a new (heavy) pull — its own play-by-play subsystem, below.
 
 - Config: [`scripts/com.nbalineup.supplementary.mini.plist`](../scripts/com.nbalineup.supplementary.mini.plist), installed on the mini as `~/Library/LaunchAgents/com.nbalineup.supplementary.plist` → `StartCalendarInterval` Weekday 1 (Monday), 08:00. Runs on next wake if asleep.
 - [`scripts/run_supplementary.sh`](../scripts/run_supplementary.sh): pull `main` → `python -m pipeline.main --supplementary-only` (~220 API calls) → `python -m pipeline.main --legacy-lineups-only` (~120 calls, separate invocation so one can't sink the other) → stage the published CSVs → commit `data: refresh supplementary stats - <date>` → push (only if something changed).
-- Output: **everything databallr-style** — on/off, clutch, play types, tracking, defense tracking, hustle, estimated metrics, the **slim 2/3-man lineups** — **plus the legacy 5-man lineup CSV** the dashboard reads.
+- Output: **everything databallr-style** — on/off, clutch, play types, tracking, defense tracking, hustle, estimated metrics — **plus the legacy 5-man lineup CSV** the dashboard reads.
 - The legacy fetch (`pipeline/fetch_lineups.py::fetch_legacy_lineups`) writes a byte-identical file when nothing changed and refuses to overwrite a complete table with a partial one, so a flaky run never publishes a half-empty dashboard.
 - Why residential: it routes nba_api through `curl_cffi` (Chrome TLS impersonation) from a home IP, which `stats.nba.com` accepts. See [`pipeline/nba_http_patch.py`](../pipeline/nba_http_patch.py).
 - Setup runbook: [`scripts/SETUP_MACMINI.md`](../scripts/SETUP_MACMINI.md). (The mini was briefly mis-diagnosed as "blocked" — that was a test-command false negative; see [`docs/MINI_NBA_BLOCK_DEBUG.md`](./MINI_NBA_BLOCK_DEBUG.md).)
+
+### Monthly — slim 2/3-man lineups (`run_lineups_full.sh`, 1st of the month 14:00)
+
+- [`scripts/run_lineups_full.sh`](../scripts/run_lineups_full.sh) + [`scripts/com.nbalineup.lineups-full.mini.plist`](../scripts/com.nbalineup.lineups-full.mini.plist): pull `main` → `python -m pipeline.main --lineups-only` (the full 5/3/2-man fetch, ~2,000 calls, ~2h) → publish only `lineups_slim_3man_<season>.csv` and `lineups_slim_2man_<season>.csv`. The weekly jobs do **not** build these. Skips the offseason, waits for a weekly job that is still running, and keeps the published file if the new one shrank. Commit `data: refresh slim 2/3-man lineups - <date>`.
+
+### Watchdog — `data-freshness.yml` (GitHub Actions, daily)
+
+- [`.github/workflows/data-freshness.yml`](../.github/workflows/data-freshness.yml) runs [`scripts/check_freshness.py`](../scripts/check_freshness.py): fails when game logs or the schedule are more than 8 days behind the games actually played. It fetches nothing from the NBA, so it runs fine from a datacenter.
 
 ### Optional — mid-week 5-man refresh (`run_lineups.sh`, Wed + Fri)
 

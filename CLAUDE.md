@@ -59,7 +59,9 @@ python -m pipeline.main --rapm-only           # RAPM + re-export player_index (~
 
 Publishers: `scripts/run_supplementary.sh` (Mac mini, weekly — supplementary +
 the legacy 5-man file) and `scripts/run_rapm.sh` (RAPM, separate slower
-cadence). RAPM caches raw PBP JSON under `data/rapm_cache/` (gitignored) so
+cadence), plus `scripts/run_lineups_full.sh` (monthly, the slim 2/3-man lineup
+files). A daily GitHub Action (`scripts/check_freshness.py`) fails when the
+published data falls behind the schedule. RAPM caches raw PBP JSON under `data/rapm_cache/` (gitignored) so
 reruns are free. **There is no cloud producer any more**: the Railway cron that
 used to publish the legacy 5-man file was retired in 2026-09 (datacenter IPs are
 throttled; it had been missing most runs).

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nbalineup.lineups-full</string>
+
+    <!-- Monthly full lineup fetch: publishes the slim 2-man / 3-man lineup files
+         (see scripts/run_lineups_full.sh). About 2,000 calls and 2 hours. -->
+
+    <!-- Mac mini paths (user: meharpal, clone dir: ~/apps/NBA_Lineup202324_Analyzer — NOT ~/Documents, which macOS TCC blocks for launchd). -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/meharpal/apps/NBA_Lineup202324_Analyzer/scripts/run_lineups_full.sh</string>
+    </array>
+
+    <!-- launchd starts jobs with a bare PATH; give it git + homebrew. -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <!-- 1st of every month at 14:00 local: the 08:00 Monday and Saturday jobs
+         have long finished by then. Runs on next wake if the mini was asleep. -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Day</key>
+        <integer>1</integer>
+        <key>Hour</key>
+        <integer>14</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/meharpal/apps/NBA_Lineup202324_Analyzer/scripts/logs/launchd.lineups-full.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/meharpal/apps/NBA_Lineup202324_Analyzer/scripts/logs/launchd.lineups-full.err.log</string>
+</dict>
+</plist>
