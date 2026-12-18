@@ -38,7 +38,7 @@ from .fetch_rapm import (
     _clock_seconds,
     _period_len,
     fetch_game_ids,
-    _cached,
+    fetch_game_log,
 )
 
 logger = logging.getLogger("pipeline.compute_wpa")
@@ -171,12 +171,7 @@ def compute_wpa(
 
     gids = fetch_game_ids(season, season_type)
     # Game date + matchup for the biggest-plays table, from the schedule cache.
-    sched = _cached(
-        f"schedule_{season}_{season_type.replace(' ', '')}",
-        "leaguegamelog",
-        {"Counter": 0, "Direction": "ASC", "LeagueID": "00", "PlayerOrTeam": "T",
-         "Season": season, "SeasonType": season_type, "Sorter": "DATE"},
-    )["resultSets"][0]
+    sched = fetch_game_log(season, season_type)["resultSets"][0]
     si = {h: i for i, h in enumerate(sched["headers"])}
     game_meta: Dict[str, Tuple[str, str]] = {}
     for row in sched["rowSet"]:

@@ -40,6 +40,26 @@ def previous_season(season: str) -> str:
     return season_label(int(season[:4]) - 1)
 
 
+def season_end(season: str) -> _dt.date:
+    """A date safely after the season's last game: 1 July of its second year."""
+    return _dt.date(int(season[:4]) + 1, 7, 1)
+
+
+def cache_is_current(path, season: str, max_age_hours: float, now: _dt.datetime | None = None) -> bool:
+    """Whether a cached API response for ``season`` can be reused.
+
+    A response fetched after the season ended is final. One fetched while the
+    season was still being played goes stale as games are added, so it is only
+    good for ``max_age_hours``: long enough that a re-run the same day is free,
+    short enough that the next scheduled run fetches again.
+    """
+    now = now or _dt.datetime.now()
+    fetched = _dt.datetime.fromtimestamp(path.stat().st_mtime)
+    if fetched.date() >= season_end(season):
+        return True
+    return (now - fetched) < _dt.timedelta(hours=max_age_hours)
+
+
 def resolve_season() -> str:
     """``NBA_SEASON`` if set, else the date-derived current season."""
     return os.getenv("NBA_SEASON") or current_season()

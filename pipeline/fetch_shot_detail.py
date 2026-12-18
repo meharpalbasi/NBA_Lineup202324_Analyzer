@@ -12,8 +12,10 @@ Output: ``shot_hex_{season}.csv`` with one row per (player, hex):
 plus league-aggregate rows under PLAYER_ID=0 so the frontend can color each
 player hex against the league eFG% in that exact location.
 
-Raw per-player JSON is cached under ``data/shotdetail_cache/`` (gitignored), so
-re-runs only fetch players it hasn't seen for the season.
+Raw per-player JSON is cached under ``data/shotdetail_cache/`` (gitignored).
+While the season is being played a cached response is reused for three days,
+so a re-run the same week is cheap and the weekly run refetches everyone; once
+the season is over the cache is final.
 """
 
 from __future__ import annotations
@@ -29,10 +31,12 @@ import pandas as pd
 
 from . import config
 from .fetch_rapm import _get_json
+from .season import cache_is_current
 
 logger = logging.getLogger("pipeline.fetch_shot_detail")
 
 CACHE_DIR: Path = config.DATA_DIR / "shotdetail_cache"
+SHOT_CACHE_MAX_AGE_HOURS = 72
 
 # Hex size in court units (0.1 ft) — 25 ≈ 2.5ft "radius", ~4.3ft-wide cells.
 HEX_SIZE: float = 25.0
@@ -86,7 +90,9 @@ def _fetch_player_shots(player_id: int, season: str, season_type: str) -> Option
     """One cached ShotChartDetail call for a player-season."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     cache = CACHE_DIR / f"shots_{season}_{season_type.replace(' ', '')}_{player_id}.json"
-    if cache.exists():
+    # A player keeps taking shots until the season ends, so an in-season
+    # response is only reused for a few days (a same-week re-run stays cheap).
+    if cache.exists() and cache_is_current(cache, season, SHOT_CACHE_MAX_AGE_HOURS):
         try:
             return json.loads(cache.read_text())
         except Exception:
