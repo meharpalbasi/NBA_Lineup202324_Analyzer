@@ -6,14 +6,14 @@
 # (`lineups_slim_3man_<season>.csv`, `lineups_slim_2man_<season>.csv`).
 #
 # They are built from the FULL lineup fetch (5/3/2-man × every measure type,
-# ~2,000 API calls, ~2 hours), which is too heavy for the weekly jobs. Without
+# ~2,000 API calls, ~2 hours), which is too heavy for the daily and weekly jobs. Without
 # this job the current season has no slim files at all: 2026-27 had none until
 # December. Monthly is a compromise between freshness and load on
 # stats.nba.com; the files keep only lineups with 100+ minutes, so they move
 # slowly.
 #
 # launchd: scripts/com.nbalineup.lineups-full.mini.plist (1st of the month,
-# 14:00, well clear of the 08:00 weekly jobs). Residential IP only.
+# 14:00, well clear of the 08:00 and 09:00 jobs). Residential IP only.
 # -----------------------------------------------------------------------------
 set -euo pipefail
 
@@ -35,7 +35,7 @@ fi
 # 0. Every job pulls and pushes main, so never overlap one that is running
 #    late. Give up after 3 hours rather than queue forever.
 waited=0
-while pgrep -f 'scripts/run_(supplementary|rapm|lineups)\.sh' >/dev/null; do
+while pgrep -f 'scripts/run_(supplementary|rapm)\.sh' >/dev/null; do
   if [ "$waited" -ge 180 ]; then
     echo "[$(ts)] Another job has been running for 3h — giving up until next month." >&2
     exit 1
@@ -101,7 +101,8 @@ if git diff --staged --quiet; then
   echo "[$(ts)] No changes — slim lineups already current."
 else
   git commit -m "data: refresh slim 2/3-man lineups - $(date '+%Y-%m-%d')"
-  git push origin main
+  # Another job may have pushed while this one ran; rebase onto it and retry once.
+  git push origin main || { git pull --rebase --autostash origin main && git push origin main; }
   echo "[$(ts)] Pushed updated slim lineups."
 fi
 

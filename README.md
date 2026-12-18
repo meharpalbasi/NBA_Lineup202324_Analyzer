@@ -65,7 +65,7 @@ published slim `lineups_slim_{2,3}man_{season}.csv` (Totals, MIN≥100, ~40 cols
 `/dashboard` 5-man view reads (and whose existence tells the frontend a new
 season has started). A light fetch: 5-man × Totals × Base+Advanced × Regular
 Season + Playoffs, 120 `TeamDashLineups` calls, a few minutes. Run with
-`--legacy-lineups-only`; the weekly Mac mini job does. The output is byte-identical
+`--legacy-lineups-only`; the daily Mac mini job does. The output is byte-identical
 across runs when nothing changed (deterministic column and row order), and the
 fetcher refuses to overwrite a complete file with a partial one.
 
@@ -152,13 +152,11 @@ The CSVs in `data/` are published to `main` by automated producers, **not** by a
 plain `git push` from a dev box. See [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
 In short:
 
-- **Mac mini (residential, weekly)** — `scripts/run_supplementary.sh`: everything
+- **Mac mini (residential, daily)** — `scripts/run_supplementary.sh`: everything
   supplementary + the computed metrics + `player_index`, **and** the legacy 5-man
   dashboard CSV (`--legacy-lineups-only`).
 - **RAPM** — `scripts/run_rapm.sh` (`--rapm-only`), on its own slower cadence
   because it's a ~1h job; publishes `rapm_*.csv` + the RAPM-merged `player_index`.
-- *(Optional)* **`scripts/run_lineups.sh`** — mid-week refresh of just the 5-man
-  file (Wed + Fri plist) if weekly isn't fresh enough during the season.
 
 There is no cloud producer: the Railway cron that used to publish the 5-man file
 was retired in 2026-09 (datacenter IPs are throttled by `stats.nba.com`).

@@ -1,7 +1,7 @@
 # Mac mini setup — supplementary data publisher
 
 The Mac mini is the **publisher** of everything in `data/`: it runs
-`scripts/run_supplementary.sh` weekly on a home/residential IP and pushes the rich
+`scripts/run_supplementary.sh` daily on a home/residential IP and pushes the rich
 CSVs to GitHub (on/off, clutch, play types, tracking, hustle, defense tracking,
 estimated metrics) **and** the legacy 5-man lineup CSV the
 dashboard reads (`NBALineup…BaseAdvanced.csv`, via `--legacy-lineups-only`).
@@ -20,10 +20,9 @@ been missing most of its runs.)
 
 | Job | Where | Produces |
 |-----|-------|----------|
-| `scripts/run_supplementary.sh` (Mon 08:00) | **Mac mini** | on/off, clutch, play types, tracking, hustle, defense, estimated, **legacy 5-man lineup CSV** |
-| `scripts/run_rapm.sh` (Sat 08:00) | **Mac mini** | RAPM, chemistry, WPA, refreshed `player_index` |
+| `scripts/run_supplementary.sh` (daily 08:00) | **Mac mini** | on/off, clutch, play types, tracking, hustle, defense, estimated, **legacy 5-man lineup CSV** |
+| `scripts/run_rapm.sh` (Sat 09:00) | **Mac mini** | RAPM, chemistry, WPA, refreshed `player_index` |
 | `scripts/run_lineups_full.sh` (1st of the month, 14:00) | **Mac mini** | slim 2-man / 3-man lineup files (full lineup fetch, ~2,000 calls, ~2h) |
-| `scripts/run_lineups.sh` (Wed + Fri 08:00, **optional**) | Mac mini | legacy 5-man lineup CSV only — load if weekly is too stale in-season |
 
 ---
 
@@ -68,7 +67,7 @@ git config user.email "meharpalbasi45@gmail.com"
 bash scripts/run_supplementary.sh   # pulls main, ~220 calls, commits + pushes CSVs if changed
 ```
 
-## Install the weekly schedule (launchd)
+## Install the daily schedule (launchd)
 
 Use the **`.mini`** plist — the non-`.mini` one has the laptop's paths — installed under
 the label filename:
@@ -84,7 +83,7 @@ tail -f scripts/logs/launchd.out.log scripts/logs/launchd.err.log
 > If this mini's username / clone path isn't `/Users/meharpal/apps/NBA_Lineup202324_Analyzer`,
 > edit the three hard-coded paths in `scripts/com.nbalineup.supplementary.mini.plist` before copying it.
 
-Default schedule: **Mondays 08:00 local**. If the mini is asleep/off then, launchd runs the
+Default schedule: **every day at 08:00 local** (weekly on Mondays until 2026-12). If the mini is asleep/off then, launchd runs the
 job on next wake. To change the time, edit `StartCalendarInterval` in the `.mini` plist, then
 reload:
 
@@ -94,34 +93,21 @@ cp scripts/com.nbalineup.supplementary.mini.plist ~/Library/LaunchAgents/com.nba
 launchctl load -w ~/Library/LaunchAgents/com.nbalineup.supplementary.plist
 ```
 
-## Optional: mid-week 5-man lineup refresh (launchd) — Wednesdays + Fridays 08:00
-
-The Monday job already refreshes the legacy 5-man CSV. If you want the every-2-days
-cadence the old Railway cron had during the season, also load the lineups-only job
-(`scripts/run_lineups.sh`, ~120 calls, a few minutes, commits only when the file changed):
-
-```bash
-cp scripts/com.nbalineup.lineups.mini.plist ~/Library/LaunchAgents/com.nbalineup.lineups.plist
-launchctl load -w ~/Library/LaunchAgents/com.nbalineup.lineups.plist
-launchctl start com.nbalineup.lineups           # optional: run once now
-tail -f scripts/logs/launchd.lineups.out.log scripts/logs/launchd.lineups.err.log
-```
-
 ## Knowing when it has stopped
 
 Nothing on the mini reports a missed run, and launchd does not replay runs missed while the
 machine was off (FileVault leaves it at the login screen after a power cut; that cost five weeks
 of data in Nov-Dec 2026). `.github/workflows/data-freshness.yml` runs
 `scripts/check_freshness.py` daily and fails, with an email from GitHub, once published games
-are more than 8 days behind the schedule: a missed Monday run shows up on Tuesday, a missed
-Saturday run on Sunday. When it fails, log in to the mini and read `scripts/logs/`.
+fall behind the schedule: two missed daily runs in a row show up on the second day, a missed
+Saturday RAPM run on Sunday. When it fails, log in to the mini and read `scripts/logs/`.
 
 ## Install the monthly full lineup fetch (launchd) — 1st of the month, 14:00
 
 The slim 2-man / 3-man lineup files (`lineups_slim_{3,2}man_<season>.csv`) come from the full
-lineup fetch, which is too heavy for the weekly jobs (~2,000 calls, ~2 hours). Without this job
+lineup fetch, which is too heavy for the daily and weekly jobs (~2,000 calls, ~2 hours). Without this job
 the current season has none, and the site hides its 3-man / 2-man views.
-`scripts/run_lineups_full.sh` waits for any weekly job still running, skips the offseason, and
+`scripts/run_lineups_full.sh` waits for any other job still running, skips the offseason, and
 never publishes a file that shrank.
 
 ```bash
@@ -130,7 +116,7 @@ launchctl load -w ~/Library/LaunchAgents/com.nbalineup.lineups-full.plist
 tail -f scripts/logs/launchd.lineups-full.out.log scripts/logs/launchd.lineups-full.err.log
 ```
 
-## Install the weekly RAPM job (launchd) — Saturdays 08:00
+## Install the weekly RAPM job (launchd) — Saturdays 09:00
 
 The heavy job: RAPM + lineup chemistry + WPA + biggest plays, then a refreshed
 player index (`scripts/run_rapm.sh`). Same install dance with the RAPM plist:
@@ -150,7 +136,8 @@ Notes:
   cached on this machine (`multi_cache_ready` guard — it logs and skips
   otherwise). To backfill them once, overnight:
   `NBA_SEASON=2024-25 venv/bin/python -m pipeline.fetch_rapm && NBA_SEASON=2023-24 venv/bin/python -m pipeline.fetch_rapm`
-- Saturday is deliberate: it can't race the Monday supplementary job.
+- 09:00 is deliberate: the daily supplementary job starts at 08:00 and takes about 20 minutes,
+  and `run_rapm.sh` waits if it is still running. Both rebase and retry if a push is rejected.
 
 ## Retire the laptop's job (do this once, on the laptop)
 
@@ -207,7 +194,7 @@ Since 2026-09 the rollover is automatic end to end:
 
 - **Season string:** `pipeline/season.py` flips to the new season on **1 October**
   (`NBA_SEASON` still overrides). The legacy 5-man file follows the same rule, so
-  `NBALineup<new season>_…csv` appears on the first Monday run after games are played.
+  `NBALineup<new season>_…csv` appears on the first daily run after games are played.
 - **Empty weeks before opening night:** fetchers skip empty results, `run_rapm.sh`
   exits cleanly until `player_stats_<season>.csv` exists, so nothing is published
   until real games are in.

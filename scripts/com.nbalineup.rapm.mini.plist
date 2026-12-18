@@ -19,15 +19,15 @@
         <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     </dict>
 
-    <!-- Weekly: Saturdays at 08:00 local — a day where the ~1h RAPM job (plus
-         a one-time ~5h backfill on the first run of a season) doesn't race the
-         Monday supplementary job. Runs on next wake if the mini was asleep. -->
+    <!-- Weekly: Saturdays at 09:00 local, an hour after the daily supplementary
+         job (about 20 minutes), whose fresh player stats it reads. run_rapm.sh
+         also waits if that job is still going. Runs on next wake if the mini was asleep. -->
     <key>StartCalendarInterval</key>
     <dict>
         <key>Weekday</key>
         <integer>6</integer>
         <key>Hour</key>
-        <integer>8</integer>
+        <integer>9</integer>
         <key>Minute</key>
         <integer>0</integer>
     </dict>

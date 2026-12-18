@@ -15,7 +15,7 @@ CSVs over GitHub's raw CDN — there is no API server or database.
 
 ```mermaid
 flowchart LR
-  M["Mac mini<br/>(launchd: weekly supplementary + 5-man lineups, weekly RAPM)"]
+  M["Mac mini<br/>(launchd: daily supplementary + 5-man lineups, weekly RAPM, monthly slim lineups)"]
   L["Laptop<br/>(manual fallback)"]
   D[("data/ on main<br/>NBA_Lineup202324_Analyzer")]
   F["Next.js app<br/>(client-side fetch + parse)"]
@@ -59,7 +59,7 @@ derived from the pulls above by `pipeline/compute_impact.py` and merged into
 `player_index` by `pipeline/export_web.py`. **RAPM** is the one exception that
 needs a new (heavy) pull — its own play-by-play subsystem, below.
 
-## Producer 1 — Mac mini (launchd), Mondays 08:00 local — **the publisher**
+## Producer 1 — Mac mini (launchd), daily 08:00 local — **the publisher**
 
 - Config: [`scripts/com.nbalineup.supplementary.mini.plist`](../scripts/com.nbalineup.supplementary.mini.plist), installed on the mini as `~/Library/LaunchAgents/com.nbalineup.supplementary.plist` → `StartCalendarInterval` Weekday 1 (Monday), 08:00. Runs on next wake if asleep.
 - [`scripts/run_supplementary.sh`](../scripts/run_supplementary.sh): pull `main` → `python -m pipeline.main --supplementary-only` (~220 API calls) → `python -m pipeline.main --legacy-lineups-only` (~120 calls, separate invocation so one can't sink the other) → stage the published CSVs → commit `data: refresh supplementary stats - <date>` → push (only if something changed).
@@ -76,10 +76,6 @@ needs a new (heavy) pull — its own play-by-play subsystem, below.
 
 - [`.github/workflows/data-freshness.yml`](../.github/workflows/data-freshness.yml) runs [`scripts/check_freshness.py`](../scripts/check_freshness.py): fails when game logs or the schedule are more than 8 days behind the games actually played. It fetches nothing from the NBA, so it runs fine from a datacenter.
 
-### Optional — mid-week 5-man refresh (`run_lineups.sh`, Wed + Fri)
-
-- [`scripts/run_lineups.sh`](../scripts/run_lineups.sh) + [`scripts/com.nbalineup.lineups.mini.plist`](../scripts/com.nbalineup.lineups.mini.plist): the `--legacy-lineups-only` step on its own, Wednesdays and Fridays 08:00. With Monday's job that is the every-2-days cadence Railway had. **Not loaded by default** — load it if weekly lineups feel stale in-season. Commit `data: refresh 5-man lineups - <date>`, only when the file changed.
-
 ## Producer 1b — RAPM (`run_rapm.sh`, residential, separate cadence)
 
 - [`scripts/run_rapm.sh`](../scripts/run_rapm.sh): pull `main` → `python -m pipeline.main --rapm-only` → stage `rapm_*.csv` + the refreshed `player_index_*.csv` → commit `data: refresh RAPM - <date>` → push.
@@ -90,7 +86,7 @@ needs a new (heavy) pull — its own play-by-play subsystem, below.
 
 ## Producer 2 — Laptop (manual fallback)
 
-- Same repo + venv as the mini; can publish on demand with `bash scripts/run_supplementary.sh` (which includes the 5-man file) or just `bash scripts/run_lineups.sh`.
+- Same repo + venv as the mini; can publish on demand with `bash scripts/run_supplementary.sh` (which includes the 5-man file).
 - Its **scheduled** LaunchAgent has been **retired** (`launchctl unload …`) so it doesn't race the mini. Re-enable with `launchctl load -w …` if the mini is ever offline for a while.
 
 ## How the frontend consumes it
@@ -124,7 +120,7 @@ needs a new (heavy) pull — its own play-by-play subsystem, below.
 
 ## Operating notes
 
-- **Publish supplementary data now (manually):** on a residential machine, `bash scripts/run_supplementary.sh` (commits + pushes only if data changed). Just the 5-man file: `bash scripts/run_lineups.sh`.
+- **Publish supplementary data now (manually):** on a residential machine, `bash scripts/run_supplementary.sh` (commits + pushes only if data changed).
 - **Health check (NOT a bare curl one-liner):** `python -m pipeline.main --supplementary-only --dry-run`. A header-less request to `/stats/*` hangs ~20s even when everything is fine — see [`docs/MINI_NBA_BLOCK_DEBUG.md`](./MINI_NBA_BLOCK_DEBUG.md).
 - **Change a schedule:** edit `StartCalendarInterval` in the relevant `.mini` plist, then `launchctl unload && launchctl load -w` it.
 - **Confirm a run happened:** look for the commit messages above on `main`, or tail `scripts/logs/launchd.{out,err}.log` (`launchd.lineups.*.log` for the optional mid-week job).
