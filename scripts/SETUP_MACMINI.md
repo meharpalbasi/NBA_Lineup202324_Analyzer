@@ -3,7 +3,7 @@
 The Mac mini is the **publisher** of everything in `data/`: it runs
 `scripts/run_supplementary.sh` weekly on a home/residential IP and pushes the rich
 CSVs to GitHub (on/off, clutch, play types, tracking, hustle, defense tracking,
-estimated metrics, the slim 2/3-man lineups) **and** the legacy 5-man lineup CSV the
+estimated metrics) **and** the legacy 5-man lineup CSV the
 dashboard reads (`NBALineup…BaseAdvanced.csv`, via `--legacy-lineups-only`).
 
 Why a residential machine and not the cloud: `stats.nba.com` (Akamai) blocks
@@ -20,8 +20,9 @@ been missing most of its runs.)
 
 | Job | Where | Produces |
 |-----|-------|----------|
-| `scripts/run_supplementary.sh` (Mon 08:00) | **Mac mini** | on/off, clutch, play types, tracking, hustle, defense, estimated, slim 2/3-man lineups, **legacy 5-man lineup CSV** |
+| `scripts/run_supplementary.sh` (Mon 08:00) | **Mac mini** | on/off, clutch, play types, tracking, hustle, defense, estimated, **legacy 5-man lineup CSV** |
 | `scripts/run_rapm.sh` (Sat 08:00) | **Mac mini** | RAPM, chemistry, WPA, refreshed `player_index` |
+| `scripts/run_lineups_full.sh` (1st of the month, 14:00) | **Mac mini** | slim 2-man / 3-man lineup files (full lineup fetch, ~2,000 calls, ~2h) |
 | `scripts/run_lineups.sh` (Wed + Fri 08:00, **optional**) | Mac mini | legacy 5-man lineup CSV only — load if weekly is too stale in-season |
 
 ---
@@ -104,6 +105,29 @@ cp scripts/com.nbalineup.lineups.mini.plist ~/Library/LaunchAgents/com.nbalineup
 launchctl load -w ~/Library/LaunchAgents/com.nbalineup.lineups.plist
 launchctl start com.nbalineup.lineups           # optional: run once now
 tail -f scripts/logs/launchd.lineups.out.log scripts/logs/launchd.lineups.err.log
+```
+
+## Knowing when it has stopped
+
+Nothing on the mini reports a missed run, and launchd does not replay runs missed while the
+machine was off (FileVault leaves it at the login screen after a power cut; that cost five weeks
+of data in Nov-Dec 2026). `.github/workflows/data-freshness.yml` runs
+`scripts/check_freshness.py` daily and fails, with an email from GitHub, once published games
+are more than 8 days behind the schedule: a missed Monday run shows up on Tuesday, a missed
+Saturday run on Sunday. When it fails, log in to the mini and read `scripts/logs/`.
+
+## Install the monthly full lineup fetch (launchd) — 1st of the month, 14:00
+
+The slim 2-man / 3-man lineup files (`lineups_slim_{3,2}man_<season>.csv`) come from the full
+lineup fetch, which is too heavy for the weekly jobs (~2,000 calls, ~2 hours). Without this job
+the current season has none, and the site hides its 3-man / 2-man views.
+`scripts/run_lineups_full.sh` waits for any weekly job still running, skips the offseason, and
+never publishes a file that shrank.
+
+```bash
+cp scripts/com.nbalineup.lineups-full.mini.plist ~/Library/LaunchAgents/com.nbalineup.lineups-full.plist
+launchctl load -w ~/Library/LaunchAgents/com.nbalineup.lineups-full.plist
+tail -f scripts/logs/launchd.lineups-full.out.log scripts/logs/launchd.lineups-full.err.log
 ```
 
 ## Install the weekly RAPM job (launchd) — Saturdays 08:00
