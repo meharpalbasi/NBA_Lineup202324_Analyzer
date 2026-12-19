@@ -1223,12 +1223,12 @@ CLOSE_DEF_PERSON_ID,PLAYER_NAME,PLAYER_LAST_TEAM_ID,PLAYER_LAST_TEAM_ABBREVIATIO
 1630551,Justin Champagnie,1610612764,WAS,G-F,25.0,3,3,0.476,,,,,,Less Than 10Ft,Regular Season,,,,,-0.367,,,,,,,,,2.0,10.0,0.2,0.567,,,,
 1630551,Justin Champagnie,1610612764,WAS,G-F,25.0,3,3,0.381,,,,,,Less Than 6Ft,Regular Season,,,,,-0.373,,,,,2.0,8.0,0.25,0.623,,,,,,,,
 1630551,Justin Champagnie,1610612764,WAS,G-F,25.0,3,3,1.0,5.0,21.0,0.238,0.453,-0.215,Overall,Regular Season,,,,,,,,,,,,,,,,,,,,,
-1630552,Jalen Johnson,1610612737,ATL,F,24.0,21,21,0.585,,,,,,2 Pointers,Regular Season,81.0,134.0,0.604,0.556,0.049,,,,,,,,,,,,,,,,
-1630552,Jalen Johnson,1610612737,ATL,F,24.0,21,21,0.415,,,,,,3 Pointers,Regular Season,,,,,0.042,37.0,95.0,0.389,0.347,,,,,,,,,,,,
-1630552,Jalen Johnson,1610612737,ATL,F,24.0,21,21,0.467,,,,,,Greater Than 15Ft,Regular Season,,,,,0.04,,,,,,,,,,,,,42.0,107.0,0.393,0.352
-1630552,Jalen Johnson,1610612737,ATL,F,24.0,21,21,0.48,,,,,,Less Than 10Ft,Regular Season,,,,,0.033,,,,,,,,,71.0,110.0,0.645,0.612,,,,
-1630552,Jalen Johnson,1610612737,ATL,F,24.0,21,20,0.389,,,,,,Less Than 6Ft,Regular Season,,,,,0.057,,,,,64.0,89.0,0.719,0.662,,,,,,,,
-1630552,Jalen Johnson,1610612737,ATL,F,24.0,21,21,1.0,118.0,229.0,0.515,0.471,0.044,Overall,Regular Season,,,,,,,,,,,,,,,,,,,,,
+1630552,Jalen Johnson,1610612737,ATL,F,25.0,21,21,0.585,,,,,,2 Pointers,Regular Season,81.0,134.0,0.604,0.556,0.049,,,,,,,,,,,,,,,,
+1630552,Jalen Johnson,1610612737,ATL,F,25.0,21,21,0.415,,,,,,3 Pointers,Regular Season,,,,,0.042,37.0,95.0,0.389,0.347,,,,,,,,,,,,
+1630552,Jalen Johnson,1610612737,ATL,F,25.0,21,21,0.467,,,,,,Greater Than 15Ft,Regular Season,,,,,0.04,,,,,,,,,,,,,42.0,107.0,0.393,0.352
+1630552,Jalen Johnson,1610612737,ATL,F,25.0,21,21,0.48,,,,,,Less Than 10Ft,Regular Season,,,,,0.033,,,,,,,,,71.0,110.0,0.645,0.612,,,,
+1630552,Jalen Johnson,1610612737,ATL,F,25.0,21,20,0.389,,,,,,Less Than 6Ft,Regular Season,,,,,0.057,,,,,64.0,89.0,0.719,0.662,,,,,,,,
+1630552,Jalen Johnson,1610612737,ATL,F,25.0,21,21,1.0,118.0,229.0,0.515,0.471,0.044,Overall,Regular Season,,,,,,,,,,,,,,,,,,,,,
 1630557,Corey Kispert,1610612737,ATL,F,27.0,17,17,0.624,,,,,,2 Pointers,Regular Season,34.0,68.0,0.5,0.514,-0.014,,,,,,,,,,,,,,,,
 1630557,Corey Kispert,1610612737,ATL,F,27.0,17,17,0.376,,,,,,3 Pointers,Regular Season,,,,,-0.038,13.0,41.0,0.317,0.355,,,,,,,,,,,,
 1630557,Corey Kispert,1610612737,ATL,F,27.0,17,17,0.459,,,,,,Greater Than 15Ft,Regular Season,,,,,-0.02,,,,,,,,,,,,,17.0,50.0,0.34,0.36
@@ -2526,12 +2526,12 @@ CLOSE_DEF_PERSON_ID,PLAYER_NAME,PLAYER_LAST_TEAM_ID,PLAYER_LAST_TEAM_ABBREVIATIO
 1642912,Isaiah Evans,1610612750,MIN,F,21.0,4,2,0.4,,,,,,Less Than 10Ft,Regular Season,,,,,0.546,,,,,,,,,2.0,2.0,1.0,0.455,,,,
 1642912,Isaiah Evans,1610612750,MIN,F,21.0,4,2,0.4,,,,,,Less Than 6Ft,Regular Season,,,,,0.409,,,,,2.0,2.0,1.0,0.592,,,,,,,,
 1642912,Isaiah Evans,1610612750,MIN,F,21.0,4,4,1.0,4.0,5.0,0.8,0.435,0.365,Overall,Regular Season,,,,,,,,,,,,,,,,,,,,,
-1642914,Javon Small,1610612763,MEM,G,23.0,20,20,0.464,,,,,,2 Pointers,Regular Season,30.0,52.0,0.577,0.514,0.063,,,,,,,,,,,,,,,,
-1642914,Javon Small,1610612763,MEM,G,23.0,20,19,0.536,,,,,,3 Pointers,Regular Season,,,,,0.043,24.0,60.0,0.4,0.357,,,,,,,,,,,,
-1642914,Javon Small,1610612763,MEM,G,23.0,20,19,0.625,,,,,,Greater Than 15Ft,Regular Season,,,,,0.046,,,,,,,,,,,,,29.0,70.0,0.414,0.368
-1642914,Javon Small,1610612763,MEM,G,23.0,20,16,0.304,,,,,,Less Than 10Ft,Regular Season,,,,,0.114,,,,,,,,,23.0,34.0,0.676,0.562,,,,
-1642914,Javon Small,1610612763,MEM,G,23.0,20,14,0.214,,,,,,Less Than 6Ft,Regular Season,,,,,0.156,,,,,18.0,24.0,0.75,0.594,,,,,,,,
-1642914,Javon Small,1610612763,MEM,G,23.0,20,20,1.0,54.0,112.0,0.482,0.439,0.044,Overall,Regular Season,,,,,,,,,,,,,,,,,,,,,
+1642914,Javon Small,1610612763,MEM,G,24.0,20,20,0.464,,,,,,2 Pointers,Regular Season,30.0,52.0,0.577,0.514,0.063,,,,,,,,,,,,,,,,
+1642914,Javon Small,1610612763,MEM,G,24.0,20,19,0.536,,,,,,3 Pointers,Regular Season,,,,,0.043,24.0,60.0,0.4,0.357,,,,,,,,,,,,
+1642914,Javon Small,1610612763,MEM,G,24.0,20,19,0.625,,,,,,Greater Than 15Ft,Regular Season,,,,,0.046,,,,,,,,,,,,,29.0,70.0,0.414,0.368
+1642914,Javon Small,1610612763,MEM,G,24.0,20,16,0.304,,,,,,Less Than 10Ft,Regular Season,,,,,0.114,,,,,,,,,23.0,34.0,0.676,0.562,,,,
+1642914,Javon Small,1610612763,MEM,G,24.0,20,14,0.214,,,,,,Less Than 6Ft,Regular Season,,,,,0.156,,,,,18.0,24.0,0.75,0.594,,,,,,,,
+1642914,Javon Small,1610612763,MEM,G,24.0,20,20,1.0,54.0,112.0,0.482,0.439,0.044,Overall,Regular Season,,,,,,,,,,,,,,,,,,,,,
 1642918,Alijah Martin,1610612761,TOR,G,24.0,23,21,0.534,,,,,,2 Pointers,Regular Season,37.0,62.0,0.597,0.542,0.055,,,,,,,,,,,,,,,,
 1642918,Alijah Martin,1610612761,TOR,G,24.0,23,20,0.466,,,,,,3 Pointers,Regular Season,,,,,-0.076,15.0,54.0,0.278,0.353,,,,,,,,,,,,
 1642918,Alijah Martin,1610612761,TOR,G,24.0,23,20,0.526,,,,,,Greater Than 15Ft,Regular Season,,,,,-0.079,,,,,,,,,,,,,17.0,61.0,0.279,0.357
