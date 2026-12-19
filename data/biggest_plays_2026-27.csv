@@ -1,18 +1,18 @@
 GAME_ID,GAME_DATE,MATCHUP,PLAYER_ID,PLAYER_NAME,TEAM_ABBREVIATION,PERIOD,CLOCK,DESCRIPTION,WP_BEFORE,WP_AFTER,WPA,SEASON_TYPE
+0022600275,2026-11-21,NYK vs. POR,1628969,M. Bridges,NYK,4,00:00.00,Bridges 25' 3PT Step Back Jump Shot (12 PTS) (Hart 6 AST),0.0,0.977,0.977,Regular Season
 0022600186,2026-11-04,LAC vs. MIA,202691,K. Thompson,MIA,5,00:01.00,Thompson 24' 3PT Jump Shot (30 PTS) (Antetokounmpo 6 AST),0.0,0.976,0.976,Regular Season
-0022600275,2026-11-21,NYK vs. POR,1628969,M. Bridges,NYK,4,00:00.00,Bridges 25' 3PT Step Back Jump Shot (12 PTS) (Hart 6 AST),0.0,0.976,0.976,Regular Season
 0022601224,2026-12-10,LAL vs. UTA,1641718,K. George,UTA,4,00:01.20,George 26' 3PT Step Back Jump Shot (26 PTS) (Nurkic 6 AST),0.0,0.976,0.976,Regular Season
-0022600128,2026-10-27,BOS vs. BKN,1628369,J. Tatum,BOS,5,00:00.00,Tatum 17' Turnaround Jump Shot (40 PTS) (White 7 AST),0.024,0.976,0.952,Regular Season
+0022600128,2026-10-27,BOS vs. BKN,1628369,J. Tatum,BOS,5,00:00.00,Tatum 17' Turnaround Jump Shot (40 PTS) (White 7 AST),0.024,0.977,0.953,Regular Season
 0022600254,2026-11-17,MIN vs. POR,1630183,J. McDaniels,MIN,4,00:02.60,McDaniels 2' Running Layup (22 PTS) (Dosunmu 5 AST),0.041,0.959,0.918,Regular Season
-0022600279,2026-11-21,SAC vs. BOS,1631099,K. Murray,SAC,4,00:05.00,Murray Tip Layup Shot (15 PTS),0.106,0.896,0.79,Regular Season
-0022601209,2026-12-06,MIN vs. LAC,1630228,J. Kuminga,MIN,4,00:06.40,Kuminga 1' Cutting Dunk Shot (21 PTS) (Gobert 2 AST),0.135,0.867,0.732,Regular Season
+0022600279,2026-11-21,SAC vs. BOS,1631099,K. Murray,SAC,4,00:05.00,Murray Tip Layup Shot (15 PTS),0.106,0.896,0.791,Regular Season
+0022601209,2026-12-06,MIN vs. LAC,1630228,J. Kuminga,MIN,4,00:06.40,Kuminga 1' Cutting Dunk Shot (21 PTS) (Gobert 2 AST),0.135,0.868,0.733,Regular Season
 0022601218,2026-12-10,WAS vs. IND,1627783,P. Siakam,IND,4,00:14.00,Siakam 31' 3PT Pullup Jump Shot (20 PTS) (Nembhard 4 AST),0.066,0.771,0.705,Regular Season
-0022601218,2026-12-10,WAS vs. IND,1629027,T. Young,WAS,4,00:09.10,Young 7' Driving Floating Jump Shot (26 PTS) (Davis 6 AST),0.178,0.825,0.647,Regular Season
-0022600046,2026-11-20,DET vs. TOR,1630595,C. Cunningham,DET,4,00:19.80,Cunningham 27' 3PT Step Back Jump Shot (23 PTS),0.106,0.739,0.633,Regular Season
-0022600368,2026-12-16,BOS vs. WAS,1628369,J. Tatum,BOS,4,00:22.70,Tatum 27' 3PT Jump Shot (36 PTS) (Conley 8 AST),0.122,0.725,0.603,Regular Season
-0022600279,2026-11-21,SAC vs. BOS,1630202,P. Pritchard,BOS,4,00:11.80,Pritchard 16' Fadeaway Jumper (9 PTS),0.205,0.791,0.585,Regular Season
-0022600046,2026-11-20,DET vs. TOR,1630567,S. Barnes,TOR,4,00:14.30,Barnes 5' Driving Layup (29 PTS),0.227,0.768,0.541,Regular Season
-0022600228,2026-11-12,WAS vs. DET,1642273,K. George,WAS,4,00:32.50,George 31' 3PT Jump Shot (11 PTS) (Sarr 2 AST),0.166,0.693,0.527,Regular Season
+0022601218,2026-12-10,WAS vs. IND,1629027,T. Young,WAS,4,00:09.10,Young 7' Driving Floating Jump Shot (26 PTS) (Davis 6 AST),0.178,0.826,0.648,Regular Season
+0022600046,2026-11-20,DET vs. TOR,1630595,C. Cunningham,DET,4,00:19.80,Cunningham 27' 3PT Step Back Jump Shot (23 PTS),0.105,0.739,0.634,Regular Season
+0022600368,2026-12-16,BOS vs. WAS,1628369,J. Tatum,BOS,4,00:22.70,Tatum 27' 3PT Jump Shot (36 PTS) (Conley 8 AST),0.121,0.725,0.604,Regular Season
+0022600279,2026-11-21,SAC vs. BOS,1630202,P. Pritchard,BOS,4,00:11.80,Pritchard 16' Fadeaway Jumper (9 PTS),0.205,0.791,0.586,Regular Season
+0022600046,2026-11-20,DET vs. TOR,1630567,S. Barnes,TOR,4,00:14.30,Barnes 5' Driving Layup (29 PTS),0.227,0.769,0.542,Regular Season
+0022600228,2026-11-12,WAS vs. DET,1642273,K. George,WAS,4,00:32.50,George 31' 3PT Jump Shot (11 PTS) (Sarr 2 AST),0.165,0.693,0.528,Regular Season
 0022600044,2026-11-20,BKN vs. ORL,1630532,F. Wagner,ORL,4,00:02.80,Wagner 15' Step Back Jump Shot (35 PTS),0.499,1.0,0.501,Regular Season
 0022600228,2026-11-12,WAS vs. DET,1629027,T. Young,WAS,4,00:01.10,Young 29' 3PT Jump Shot (33 PTS) (George 5 AST),0.0,0.501,0.501,Regular Season
 0022600228,2026-11-12,WAS vs. DET,1643407,A. Dybantsa,WAS,5,00:02.80,Dybantsa 7' Pullup Jump Shot (5 PTS) (Young 13 AST),0.0,0.501,0.501,Regular Season
