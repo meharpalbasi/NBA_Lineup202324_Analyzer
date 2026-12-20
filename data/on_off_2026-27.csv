@@ -1,38 +1,38 @@
 GROUP_SET,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,VS_PLAYER_ID,VS_PLAYER_NAME,COURT_STATUS,GP,MIN,PLUS_MINUS,OFF_RATING,DEF_RATING,NET_RATING,team,SEASON_TYPE
-On/Off Court,1610612737,ATL,Atlanta Hawks,1629638,"Alexander-Walker, Nickeil",On,26,827.0,0.3,111.0,110.6,0.5,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630700,"Daniels, Dyson",On,26,842.0,6.6,109.4,102.4,7.0,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1642484,"Dennis, RayJ",On,6,47.0,8.1,108.2,100.0,8.2,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1629652,"Dort, Luguentz",On,24,599.0,-1.0,113.1,113.6,-0.5,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1643544,"Ejiofor, Zuby",On,20,297.0,13.1,114.0,99.2,14.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1629638,"Alexander-Walker, Nickeil",On,27,859.0,0.6,110.8,110.0,0.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630700,"Daniels, Dyson",On,27,876.0,6.6,109.0,102.0,6.9,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1642484,"Dennis, RayJ",On,7,56.0,12.9,115.0,100.0,15.0,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1629652,"Dort, Luguentz",On,25,629.0,-0.8,112.0,112.3,-0.3,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1643544,"Ejiofor, Zuby",On,21,315.0,13.1,114.8,100.0,14.8,Atlanta Hawks,Regular Season
 On/Off Court,1610612737,ATL,Atlanta Hawks,1627827,"Finney-Smith, Dorian",On,7,28.0,52.4,127.1,77.2,49.9,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1643412,"Flemings, Kingston",On,22,549.0,-6.1,109.4,115.2,-5.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1643412,"Flemings, Kingston",On,23,582.0,-5.9,108.4,114.0,-5.6,Atlanta Hawks,Regular Season
 On/Off Court,1610612737,ATL,Atlanta Hawks,1630552,"Johnson, Jalen",On,21,694.0,-2.8,108.3,111.0,-2.7,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630557,"Kispert, Corey",On,19,291.0,14.0,112.8,100.7,12.1,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1629111,"Landale, Jock",On,13,196.0,-12.2,106.8,119.6,-12.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630557,"Kispert, Corey",On,20,322.0,14.0,114.2,101.6,12.6,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1629111,"Landale, Jock",On,14,218.0,-10.1,108.4,118.9,-10.6,Atlanta Hawks,Regular Season
 On/Off Court,1610612737,ATL,Atlanta Hawks,203468,"McCollum, CJ",On,14,369.0,3.2,112.6,110.6,2.0,Atlanta Hawks,Regular Season
 On/Off Court,1610612737,ATL,Atlanta Hawks,1642854,"Newell, Asa",On,5,55.0,15.7,109.6,89.9,19.7,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630168,"Okongwu, Onyeka",On,26,799.0,1.3,111.7,110.2,1.5,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630168,"Okongwu, Onyeka",On,27,825.0,1.5,111.1,109.5,1.6,Atlanta Hawks,Regular Season
 On/Off Court,1610612737,ATL,Atlanta Hawks,1630598,"Wiggins, Aaron",On,26,667.0,4.6,110.5,106.5,4.0,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630592,"Wilson, Jalen",On,1,3.0,17.1,100.0,100.0,0.0,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1629638,"Alexander-Walker, Nickeil",Off,26,426.0,5.7,109.7,104.2,5.5,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1643572,"Castro, Rafael",Off,12,576.0,2.7,111.2,108.8,2.4,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630700,"Daniels, Dyson",Off,26,411.0,-6.9,111.3,119.1,-7.8,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1642484,"Dennis, RayJ",Off,26,1206.0,1.9,112.1,110.3,1.7,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1629652,"Dort, Luguentz",Off,26,654.0,5.1,109.4,104.2,5.2,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1643544,"Ejiofor, Zuby",Off,26,956.0,-1.3,110.7,111.8,-1.1,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1627827,"Finney-Smith, Dorian",Off,26,1225.0,1.0,111.6,110.7,0.9,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1643412,"Flemings, Kingston",Off,26,704.0,8.6,112.1,103.8,8.3,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630592,"Wilson, Jalen",On,2,8.0,-5.7,73.3,80.0,-6.7,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1629638,"Alexander-Walker, Nickeil",Off,27,442.0,5.9,109.8,104.2,5.7,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1643572,"Castro, Rafael",Off,13,624.0,3.1,111.0,108.1,2.9,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630700,"Daniels, Dyson",Off,27,425.0,-6.4,111.4,118.8,-7.5,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1642484,"Dennis, RayJ",Off,27,1245.0,1.9,111.6,109.9,1.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1629652,"Dort, Luguentz",Off,27,672.0,5.3,109.9,104.5,5.4,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1643544,"Ejiofor, Zuby",Off,27,986.0,-1.1,110.1,111.0,-0.9,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1627827,"Finney-Smith, Dorian",Off,27,1273.0,1.2,111.5,110.3,1.1,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1643412,"Flemings, Kingston",Off,27,719.0,9.0,112.6,103.7,8.9,Atlanta Hawks,Regular Season
 On/Off Court,1610612737,ATL,Atlanta Hawks,1642933,"Gilbert, Keshon",Off,14,677.0,1.7,112.8,111.1,1.7,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1631243,"Gueye, Mouhamed",Off,26,1253.0,2.1,112.1,110.1,2.0,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630552,"Johnson, Jalen",Off,26,559.0,8.3,114.4,106.8,7.6,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630557,"Kispert, Corey",Off,26,962.0,-1.4,110.5,111.6,-1.1,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1629111,"Landale, Jock",Off,26,1057.0,4.8,112.4,107.7,4.8,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,203468,"McCollum, CJ",Off,26,884.0,1.7,110.6,109.0,1.6,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1642854,"Newell, Asa",Off,26,1198.0,1.5,112.1,110.8,1.3,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630168,"Okongwu, Onyeka",Off,26,454.0,3.7,109.7,105.3,4.5,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1643539,"Veesaar, Henri",Off,26,1253.0,2.1,112.1,110.1,2.0,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630598,"Wiggins, Aaron",Off,26,586.0,-0.7,111.0,110.7,0.2,Atlanta Hawks,Regular Season
-On/Off Court,1610612737,ATL,Atlanta Hawks,1630592,"Wilson, Jalen",Off,26,1250.0,2.1,112.1,110.1,2.0,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1631243,"Gueye, Mouhamed",Off,27,1301.0,2.4,111.9,109.7,2.3,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630552,"Johnson, Jalen",Off,27,607.0,8.3,113.9,106.2,7.7,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630557,"Kispert, Corey",Off,27,979.0,-1.5,109.7,110.9,-1.2,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1629111,"Landale, Jock",Off,27,1083.0,4.9,112.0,107.2,4.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,203468,"McCollum, CJ",Off,27,932.0,2.0,110.4,108.5,1.9,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1642854,"Newell, Asa",Off,27,1246.0,1.8,111.9,110.4,1.5,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630168,"Okongwu, Onyeka",Off,27,476.0,3.9,110.3,105.6,4.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1643539,"Veesaar, Henri",Off,27,1301.0,2.4,111.9,109.7,2.3,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630598,"Wiggins, Aaron",Off,27,634.0,0.0,110.7,109.9,0.8,Atlanta Hawks,Regular Season
+On/Off Court,1610612737,ATL,Atlanta Hawks,1630592,"Wilson, Jalen",Off,27,1293.0,2.4,112.1,109.7,2.4,Atlanta Hawks,Regular Season
 On/Off Court,1610612738,BOS,Boston Celtics,1642269,"Carter, Devin",On,4,26.0,9.1,113.7,100.0,13.7,Boston Celtics,Regular Season
 On/Off Court,1610612738,BOS,Boston Celtics,1643416,"Cenac Jr., Chris",On,10,81.0,-31.9,94.0,121.4,-27.4,Boston Celtics,Regular Season
 On/Off Court,1610612738,BOS,Boston Celtics,201144,"Conley, Mike",On,12,142.0,21.0,118.3,98.0,20.4,Boston Celtics,Regular Season
@@ -147,113 +147,116 @@ On/Off Court,1610612740,NOP,New Orleans Pelicans,1642882,"Reese, Julian",Off,29,
 On/Off Court,1610612740,NOP,New Orleans Pelicans,1630570,"Watford, Trendon",Off,29,1142.0,-7.3,112.3,119.4,-7.1,New Orleans Pelicans,Regular Season
 On/Off Court,1610612740,NOP,New Orleans Pelicans,1629627,"Williamson, Zion",Off,29,543.0,-14.7,100.8,114.7,-13.9,New Orleans Pelicans,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1643591,"Awaka, Tobe",On,4,41.0,-12.9,98.9,110.9,-12.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1641824,"Buzelis, Matas",On,27,763.0,-7.6,110.9,118.7,-7.9,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1629651,"Claxton, Nic",On,17,354.0,6.0,112.2,106.8,5.4,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1628380,"Collins, Zach",On,15,167.0,-3.7,107.9,113.4,-5.6,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1641824,"Buzelis, Matas",On,28,788.0,-8.3,110.5,119.0,-8.4,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1629651,"Claxton, Nic",On,18,375.0,4.5,110.6,107.1,3.5,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1628380,"Collins, Zach",On,16,182.0,-6.6,108.2,116.1,-7.9,Chicago Bulls,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1642855,"Essengue, Noa",On,25,338.0,2.4,116.5,113.1,3.5,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630581,"Giddey, Josh",On,25,718.0,-5.6,112.9,117.7,-4.8,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1641722,"Hawkins, Jordan",On,16,232.0,5.0,115.7,113.3,2.3,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1627741,"Hield, Buddy",On,25,489.0,-1.3,111.7,113.0,-1.3,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630200,"Jones, Tre",On,27,548.0,-1.0,109.1,111.1,-2.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1631159,"Miller, Leonard",On,15,196.0,-14.2,102.4,116.0,-13.6,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630171,"Okoro, Isaac",On,27,687.0,-8.0,108.7,115.6,-6.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630581,"Giddey, Josh",On,26,742.0,-6.5,111.9,117.8,-5.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1641722,"Hawkins, Jordan",On,17,242.0,3.8,115.4,114.1,1.3,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1627741,"Hield, Buddy",On,26,506.0,-0.5,112.7,113.1,-0.5,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630200,"Jones, Tre",On,28,569.0,-2.0,109.0,111.9,-2.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1631159,"Miller, Leonard",On,16,217.0,-14.8,102.6,116.8,-14.2,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630171,"Okoro, Isaac",On,28,711.0,-8.8,108.4,116.1,-7.7,Chicago Bulls,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1641809,"Peterson, Drew",On,1,5.0,-19.1,120.0,140.0,-20.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1626181,"Powell, Norman",On,17,500.0,-3.9,110.6,115.1,-4.4,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1626181,"Powell, Norman",On,18,526.0,-5.6,109.5,115.6,-6.2,Chicago Bulls,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1643637,"Sellers, Jaylin",On,8,96.0,4.0,104.9,103.0,1.9,Chicago Bulls,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1630188,"Smith, Jalen",On,24,613.0,-6.8,112.8,119.5,-6.7,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1643517,"Swain, Dailyn",On,8,79.0,-1.2,103.6,106.0,-2.5,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630172,"Williams, Patrick",On,20,397.0,9.8,117.6,107.7,9.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1643517,"Swain, Dailyn",On,9,87.0,-2.8,104.9,108.7,-3.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630172,"Williams, Patrick",On,21,424.0,9.7,118.1,108.2,9.8,Chicago Bulls,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1643410,"Wilson, Caleb",On,10,308.0,-15.0,109.3,124.0,-14.7,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1643591,"Awaka, Tobe",Off,27,1265.0,-3.2,113.4,116.9,-3.4,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1641824,"Buzelis, Matas",Off,27,543.0,2.2,111.7,109.7,2.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1629651,"Claxton, Nic",Off,27,952.0,-7.1,111.7,118.7,-7.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1628380,"Collins, Zach",Off,27,1139.0,-3.5,113.2,116.7,-3.6,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1642855,"Essengue, Noa",Off,27,968.0,-5.6,110.3,116.1,-5.7,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630581,"Giddey, Josh",Off,27,588.0,-1.0,109.4,110.8,-1.4,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1641722,"Hawkins, Jordan",Off,27,1074.0,-5.4,111.3,116.6,-5.4,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1627741,"Hield, Buddy",Off,27,817.0,-4.9,111.0,115.7,-4.8,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630200,"Jones, Tre",Off,27,758.0,-5.4,112.5,117.2,-4.7,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1631159,"Miller, Leonard",Off,27,1110.0,-1.6,114.1,116.0,-2.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630171,"Okoro, Isaac",Off,27,619.0,1.5,115.0,114.7,0.2,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1641809,"Peterson, Drew",Off,4,187.0,11.3,119.5,109.4,10.2,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1626181,"Powell, Norman",Off,27,806.0,-3.3,112.9,115.7,-2.7,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1643591,"Awaka, Tobe",Off,28,1313.0,-3.9,113.2,117.2,-4.1,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1641824,"Buzelis, Matas",Off,28,566.0,1.6,111.6,110.1,1.6,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1629651,"Claxton, Nic",Off,28,979.0,-7.5,111.9,119.3,-7.3,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1628380,"Collins, Zach",Off,28,1172.0,-3.8,112.8,116.7,-4.0,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1642855,"Essengue, Noa",Off,28,1016.0,-6.3,110.1,116.6,-6.4,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630581,"Giddey, Josh",Off,28,612.0,-1.3,110.0,111.6,-1.6,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1641722,"Hawkins, Jordan",Off,28,1112.0,-5.9,111.0,116.9,-5.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1627741,"Hield, Buddy",Off,28,848.0,-6.3,110.1,116.3,-6.2,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630200,"Jones, Tre",Off,28,785.0,-5.7,112.2,117.3,-5.1,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1631159,"Miller, Leonard",Off,28,1137.0,-2.1,113.8,116.3,-2.5,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630171,"Okoro, Isaac",Off,28,643.0,1.0,114.7,115.0,-0.3,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1641809,"Peterson, Drew",Off,5,235.0,4.7,116.7,113.0,3.8,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1626181,"Powell, Norman",Off,28,828.0,-3.2,113.2,115.9,-2.7,Chicago Bulls,Regular Season
 On/Off Court,1610612741,CHI,Chicago Bulls,1631115,"Robinson, Orlando",Off,7,346.0,5.8,117.0,111.2,5.7,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1643637,"Sellers, Jaylin",Off,27,1210.0,-4.1,113.4,117.7,-4.3,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630188,"Smith, Jalen",Off,27,693.0,-0.6,110.1,111.3,-1.1,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1643517,"Swain, Dailyn",Off,27,1227.0,-3.7,113.3,117.3,-4.0,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1630172,"Williams, Patrick",Off,27,909.0,-9.3,109.2,118.8,-9.6,Chicago Bulls,Regular Season
-On/Off Court,1610612741,CHI,Chicago Bulls,1643410,"Wilson, Caleb",Off,27,998.0,0.0,113.4,113.6,-0.2,Chicago Bulls,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1630583,"Aldama, Santi",On,17,272.0,8.7,117.0,110.5,6.5,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1631108,"Christie, Max",On,23,372.0,-0.5,108.0,110.5,-2.5,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1630619,"Cissé, Moussa",On,15,65.0,20.6,111.7,96.2,15.5,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1642383,"Clayton Jr., Walter",On,25,410.0,2.7,112.3,110.2,2.2,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1642843,"Flagg, Cooper",On,25,876.0,4.9,115.6,110.4,5.3,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1629655,"Gafford, Daniel",On,26,624.0,2.2,117.2,113.3,3.9,Dallas Mavericks,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1643637,"Sellers, Jaylin",Off,28,1258.0,-4.8,113.1,118.0,-4.9,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630188,"Smith, Jalen",Off,28,741.0,-1.9,109.9,112.3,-2.4,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1643517,"Swain, Dailyn",Off,28,1267.0,-4.2,112.9,117.5,-4.6,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1630172,"Williams, Patrick",Off,28,930.0,-10.5,108.5,119.2,-10.8,Chicago Bulls,Regular Season
+On/Off Court,1610612741,CHI,Chicago Bulls,1643410,"Wilson, Caleb",Off,28,1046.0,-1.0,113.0,114.2,-1.1,Chicago Bulls,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1630583,"Aldama, Santi",On,18,297.0,9.2,118.2,110.9,7.3,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1631108,"Christie, Max",On,24,384.0,-1.4,108.1,111.4,-3.3,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1630619,"Cissé, Moussa",On,16,76.0,12.1,108.1,102.0,6.1,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1642383,"Clayton Jr., Walter",On,26,429.0,1.3,112.1,111.4,0.7,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1642843,"Flagg, Cooper",On,26,910.0,6.3,116.2,109.5,6.8,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1629655,"Gafford, Daniel",On,27,644.0,3.3,117.3,112.4,4.9,Dallas Mavericks,Regular Season
 On/Off Court,1610612742,DAL,Dallas Mavericks,1641724,"Howard, Jett",On,8,29.0,33.4,109.7,84.2,25.5,Dallas Mavericks,Regular Season
 On/Off Court,1610612742,DAL,Dallas Mavericks,202681,"Irving, Kyrie",On,20,616.0,4.8,115.9,111.1,4.8,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1643516,"Johnson Jr., Morez",On,25,451.0,1.6,108.9,106.6,2.3,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1643516,"Johnson Jr., Morez",On,26,486.0,3.6,110.1,106.0,4.0,Dallas Mavericks,Regular Season
 On/Off Court,1610612742,DAL,Dallas Mavericks,1643588,"Lawal, Tobi",On,8,36.0,21.2,106.6,90.3,16.3,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1630230,"Marshall, Naji",On,23,530.0,-4.4,106.9,110.8,-3.9,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1628997,"Martin, Caleb",On,19,432.0,-0.7,117.5,117.5,0.0,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1642258,"Risacher, Zaccharie",On,26,620.0,-3.2,108.2,110.2,-1.9,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1631204,"Sasser, Marcus",On,15,190.0,-6.6,107.2,112.5,-5.3,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1630230,"Marshall, Naji",On,24,553.0,-4.0,107.6,111.2,-3.6,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1628997,"Martin, Caleb",On,20,461.0,2.2,118.5,115.9,2.7,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1642258,"Risacher, Zaccharie",On,27,653.0,-0.8,109.4,109.2,0.2,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1631204,"Sasser, Marcus",On,16,192.0,-7.5,106.4,112.9,-6.5,Dallas Mavericks,Regular Season
 On/Off Court,1610612742,DAL,Dallas Mavericks,1629023,"Washington, P.J.",On,22,670.0,-0.1,113.0,112.2,0.8,Dallas Mavericks,Regular Season
 On/Off Court,1610612742,DAL,Dallas Mavericks,1643547,"de Larrea, Sergio",On,4,46.0,-28.9,104.0,136.1,-32.1,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1630583,"Aldama, Santi",Off,26,976.0,-0.7,112.1,112.4,-0.3,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1641844,"Biberović, Tarik",Off,26,1248.0,1.3,114.2,113.0,1.2,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1631108,"Christie, Max",Off,26,876.0,2.1,114.6,112.7,1.8,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1630619,"Cissé, Moussa",Off,26,1183.0,0.3,114.1,113.7,0.4,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1642383,"Clayton Jr., Walter",Off,26,838.0,0.7,113.0,112.2,0.8,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1642843,"Flagg, Cooper",Off,26,372.0,-7.0,106.8,113.6,-6.8,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1629655,"Gafford, Daniel",Off,26,624.0,0.5,108.5,108.3,0.3,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1641724,"Howard, Jett",Off,26,1219.0,0.6,114.2,113.6,0.6,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,202681,"Irving, Kyrie",Off,26,632.0,-2.1,110.5,111.9,-1.4,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1643516,"Johnson Jr., Morez",Off,26,797.0,1.2,114.8,112.7,2.1,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1643588,"Lawal, Tobi",Off,26,1212.0,0.8,114.4,113.6,0.8,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1641726,"Lively II, Dereck",Off,26,1248.0,1.3,114.2,113.0,1.2,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1630230,"Marshall, Naji",Off,26,718.0,5.6,116.8,110.9,5.9,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1628997,"Martin, Caleb",Off,26,816.0,2.4,110.7,109.0,1.6,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1642258,"Risacher, Zaccharie",Off,26,628.0,5.8,116.6,112.0,4.6,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1631204,"Sasser, Marcus",Off,26,1058.0,2.8,115.0,112.1,2.9,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1629023,"Washington, P.J.",Off,26,578.0,3.0,112.9,109.8,3.1,Dallas Mavericks,Regular Season
-On/Off Court,1610612742,DAL,Dallas Mavericks,1643547,"de Larrea, Sergio",Off,26,1202.0,2.5,114.4,111.9,2.4,Dallas Mavericks,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1628963,"Bagley III, Marvin",On,25,319.0,-9.6,111.1,121.1,-10.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1631128,"Braun, Christian",On,24,793.0,4.6,117.4,113.0,4.4,Denver Nuggets,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1630583,"Aldama, Santi",Off,27,999.0,0.0,112.3,111.9,0.3,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1641844,"Biberović, Tarik",Off,27,1296.0,2.1,114.7,112.7,2.0,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1631108,"Christie, Max",Off,27,912.0,3.5,115.2,112.0,3.2,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1630619,"Cissé, Moussa",Off,27,1220.0,1.5,114.7,113.1,1.6,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1642383,"Clayton Jr., Walter",Off,27,867.0,2.4,113.6,111.2,2.4,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1642843,"Flagg, Cooper",Off,27,386.0,-8.0,106.8,114.7,-7.8,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1629655,"Gafford, Daniel",Off,27,652.0,0.9,109.4,108.8,0.6,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1641724,"Howard, Jett",Off,27,1267.0,1.4,114.7,113.3,1.4,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,202681,"Irving, Kyrie",Off,27,680.0,-0.4,111.7,111.5,0.2,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1643516,"Johnson Jr., Morez",Off,27,810.0,1.2,114.9,112.8,2.0,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1643588,"Lawal, Tobi",Off,27,1260.0,1.5,114.9,113.3,1.6,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1641726,"Lively II, Dereck",Off,27,1296.0,2.1,114.7,112.7,2.0,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1630230,"Marshall, Naji",Off,27,743.0,6.6,116.9,110.2,6.7,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1628997,"Martin, Caleb",Off,27,835.0,2.0,110.6,109.4,1.3,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1642258,"Risacher, Zaccharie",Off,27,643.0,5.0,116.4,112.7,3.7,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1631204,"Sasser, Marcus",Off,27,1104.0,3.7,115.6,111.7,3.8,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1629023,"Washington, P.J.",Off,27,626.0,4.4,114.0,109.5,4.5,Dallas Mavericks,Regular Season
+On/Off Court,1610612742,DAL,Dallas Mavericks,1643547,"de Larrea, Sergio",Off,27,1250.0,3.2,114.9,111.7,3.2,Dallas Mavericks,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1628963,"Bagley III, Marvin",On,26,329.0,-11.8,109.7,122.1,-12.4,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1631128,"Braun, Christian",On,25,826.0,4.1,116.9,112.9,4.0,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1642350,"Brazile, Trevon",On,25,450.0,-3.9,109.5,113.6,-4.1,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,201942,"DeRozan, DeMar",On,23,502.0,-6.4,108.6,116.7,-8.1,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,201942,"DeRozan, DeMar",On,24,515.0,-6.5,108.2,116.2,-8.0,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1643813,"Diallo, Alpha",On,9,61.0,-20.4,84.9,101.5,-16.6,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1627739,"Dunn, Kris",On,1,16.0,15.4,115.2,100.0,15.2,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,203932,"Gordon, Aaron",On,23,649.0,4.6,117.3,113.0,4.3,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1629060,"Hachimura, Rui",On,1,33.0,-8.6,113.0,118.3,-5.3,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1641747,"Holmes II, DaRon",On,6,15.0,0.0,100.0,100.0,0.0,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1643624,"Hopkins, Bryce",On,9,120.0,-7.6,108.5,117.2,-8.7,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1629661,"Johnson, Cameron",On,22,617.0,3.8,119.4,115.4,4.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,203999,"Jokić, Nikola",On,25,909.0,3.1,115.4,112.9,2.5,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1629661,"Johnson, Cameron",On,23,646.0,3.0,118.7,115.5,3.2,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,203999,"Jokić, Nikola",On,26,946.0,3.4,115.4,112.6,2.8,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1627884,"Jones Jr., Derrick",On,1,21.0,4.7,104.7,100.0,4.7,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1642461,"Jones, Spencer",On,11,195.0,-14.3,103.5,119.1,-15.7,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1626145,"Jones, Tyus",On,19,187.0,-27.5,97.0,126.9,-29.8,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1627750,"Murray, Jamal",On,24,870.0,5.4,118.6,113.3,5.2,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1627750,"Murray, Jamal",On,25,908.0,4.7,118.3,113.6,4.7,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1642948,"Nembhard, Ryan",On,12,149.0,-1.6,110.0,111.9,-2.0,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1630192,"Nnaji, Zeke",On,7,25.0,-30.9,89.5,117.5,-28.1,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1631124,"Strawther, Julian",On,9,166.0,-3.5,112.6,115.4,-2.8,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1631124,"Strawther, Julian",On,10,175.0,-5.2,110.3,114.5,-4.2,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1641715,"Whitmore, Cam",On,3,24.0,-31.9,113.0,145.3,-32.3,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1628963,"Bagley III, Marvin",Off,25,891.0,2.5,115.4,113.4,2.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1631128,"Braun, Christian",Off,25,417.0,-10.7,106.8,117.7,-10.9,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1642350,"Brazile, Trevon",Off,25,760.0,1.3,116.0,115.1,1.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,201942,"DeRozan, DeMar",Off,25,708.0,3.4,117.0,113.9,3.2,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1643813,"Diallo, Alpha",Off,25,1149.0,0.4,116.6,116.6,-0.1,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1627739,"Dunn, Kris",Off,1,48.0,-7.0,108.5,116.2,-7.7,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1628963,"Bagley III, Marvin",Off,26,929.0,2.9,115.4,113.0,2.3,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1631128,"Braun, Christian",Off,26,432.0,-10.6,106.8,117.6,-10.8,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1642350,"Brazile, Trevon",Off,26,808.0,0.7,115.5,115.0,0.5,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,201942,"DeRozan, DeMar",Off,26,743.0,2.9,116.8,114.0,2.8,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1643813,"Diallo, Alpha",Off,26,1197.0,0.0,116.2,116.5,-0.3,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1627739,"Dunn, Kris",Off,2,80.0,-11.9,105.2,117.3,-12.2,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,203932,"Gordon, Aaron",Off,24,513.0,-6.7,109.6,116.2,-6.6,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1629060,"Hachimura, Rui",Off,1,48.0,-7.0,108.5,116.2,-7.7,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1641747,"Holmes II, DaRon",Off,25,1195.0,-0.7,115.3,116.3,-1.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1643624,"Hopkins, Bryce",Off,25,1090.0,0.1,115.4,115.8,-0.4,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1629661,"Johnson, Cameron",Off,25,593.0,-5.3,107.2,114.2,-7.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,203999,"Jokić, Nikola",Off,25,301.0,-12.0,111.1,122.0,-10.8,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1627884,"Jones Jr., Derrick",Off,1,48.0,-7.0,108.5,116.2,-7.7,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1642461,"Jones, Spencer",Off,25,1015.0,1.9,116.7,114.7,2.0,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1626145,"Jones, Tyus",Off,25,1023.0,4.2,117.4,113.3,4.2,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1627750,"Murray, Jamal",Off,25,340.0,-16.1,102.3,118.2,-15.9,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1642948,"Nembhard, Ryan",Off,25,1061.0,-0.5,115.3,116.3,-1.0,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1629060,"Hachimura, Rui",Off,2,63.0,-6.9,105.1,110.9,-5.8,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1641747,"Holmes II, DaRon",Off,26,1243.0,-1.0,115.0,116.3,-1.2,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1643624,"Hopkins, Bryce",Off,26,1138.0,-0.3,115.1,115.8,-0.7,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1629661,"Johnson, Cameron",Off,26,612.0,-5.1,107.1,113.8,-6.7,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,203999,"Jokić, Nikola",Off,26,312.0,-14.2,109.6,122.7,-13.1,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1627884,"Jones Jr., Derrick",Off,2,75.0,-10.8,107.3,118.4,-11.1,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1642461,"Jones, Spencer",Off,26,1063.0,1.5,116.2,114.6,1.6,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1626145,"Jones, Tyus",Off,26,1071.0,3.7,117.0,113.3,3.7,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1627750,"Murray, Jamal",Off,26,350.0,-15.6,101.9,117.0,-15.1,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1642948,"Nembhard, Ryan",Off,26,1109.0,-0.9,114.9,116.2,-1.3,Denver Nuggets,Regular Season
 On/Off Court,1610612743,DEN,Denver Nuggets,1630192,"Nnaji, Zeke",Off,24,1137.0,0.3,116.0,116.0,0.1,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1631124,"Strawther, Julian",Off,25,1044.0,-0.2,115.0,115.4,-0.4,Denver Nuggets,Regular Season
-On/Off Court,1610612743,DEN,Denver Nuggets,1641715,"Whitmore, Cam",Off,25,1186.0,0.0,115.1,115.5,-0.4,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1631124,"Strawther, Julian",Off,26,1083.0,-0.3,115.0,115.4,-0.4,Denver Nuggets,Regular Season
+On/Off Court,1610612743,DEN,Denver Nuggets,1641715,"Whitmore, Cam",Off,26,1234.0,-0.4,114.8,115.4,-0.6,Denver Nuggets,Regular Season
 On/Off Court,1610612744,GSW,Golden State Warriors,1629646,"Bassey, Charles",On,25,444.0,-2.5,110.4,112.7,-2.3,Golden State Warriors,Regular Season
 On/Off Court,1610612744,GSW,Golden State Warriors,1643018,"Cryer, LJ",On,17,178.0,-4.9,112.9,118.9,-5.9,Golden State Warriors,Regular Season
 On/Off Court,1610612744,GSW,Golden State Warriors,201939,"Curry, Stephen",On,15,417.0,15.0,121.8,108.4,13.3,Golden State Warriors,Regular Season
@@ -357,44 +360,44 @@ On/Off Court,1610612746,LAC,LA Clippers,1642920,"Sanders, Kobe",Off,26,788.0,-8.
 On/Off Court,1610612746,LAC,LA Clippers,1629622,"Strus, Max",Off,26,774.0,-3.0,109.5,112.4,-2.9,Los Angeles Clippers,Regular Season
 On/Off Court,1610612746,LAC,LA Clippers,1643413,"Wagler, Keaton",Off,26,712.0,-6.5,109.4,115.7,-6.3,Los Angeles Clippers,Regular Season
 On/Off Court,1610612746,LAC,LA Clippers,1631104,"Wesley, Blake",Off,4,188.0,-12.5,107.9,120.6,-12.7,Los Angeles Clippers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1643418,"Carr, Cameron",On,8,48.0,-14.1,95.6,109.9,-14.3,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1643418,"Carr, Cameron",On,9,55.0,-6.1,98.4,105.5,-7.1,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1643721,"Cooper, Carson",On,3,33.0,7.3,125.0,121.2,3.8,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1629029,"Dončić, Luka",On,23,837.0,12.0,122.4,110.4,12.0,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629656,"Grimes, Quentin",On,25,733.0,8.8,115.6,107.5,8.2,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629656,"Grimes, Quentin",On,26,771.0,8.8,115.8,107.5,8.3,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1630702,"Hardy, Jaden",On,8,27.0,-54.5,81.8,134.9,-53.1,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1642355,"James, Bronny",On,7,19.0,-87.5,78.7,154.3,-75.6,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1631117,"Kessler, Walker",On,26,829.0,10.6,119.5,109.3,10.3,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1631222,"LaRavia, Jake",On,26,679.0,6.9,114.0,107.9,6.1,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1631117,"Kessler, Walker",On,27,864.0,10.9,119.8,109.3,10.5,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1631222,"LaRavia, Jake",On,27,716.0,6.8,113.8,107.8,6.0,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1626172,"Looney, Kevon",On,7,51.0,-43.6,95.7,133.3,-37.7,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1643133,"Lovering, Lawson",On,2,3.0,-37.9,85.7,133.3,-47.6,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630572,"Mamukelashvili, Sandro",On,27,560.0,5.1,117.3,112.2,5.0,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630572,"Mamukelashvili, Sandro",On,28,579.0,4.6,116.6,112.0,4.6,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1643024,"Mañon, Chris",On,2,7.0,-97.2,76.5,168.8,-92.3,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630559,"Reaves, Austin",On,21,762.0,10.8,122.2,111.2,11.0,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629012,"Sexton, Collin",On,26,452.0,-2.2,109.7,112.6,-2.9,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630559,"Reaves, Austin",On,22,798.0,10.6,121.8,111.2,10.6,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629012,"Sexton, Collin",On,27,475.0,-1.8,109.2,111.5,-2.3,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1642876,"Thiero, Adou",On,12,107.0,-2.2,110.0,107.9,2.1,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1629680,"Thybulle, Matisse",On,27,636.0,4.3,113.9,109.1,4.8,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629020,"Vanderbilt, Jarred",On,19,200.0,-1.9,107.2,108.8,-1.6,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630533,"Williams, Ziaire",On,24,524.0,2.9,118.6,116.6,1.9,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1643418,"Carr, Cameron",Off,27,1253.0,6.5,119.1,112.3,6.8,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1643721,"Cooper, Carson",Off,15,692.0,4.0,115.0,110.5,4.5,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629029,"Dončić, Luka",Off,27,464.0,-5.7,108.1,114.0,-5.9,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629656,"Grimes, Quentin",Off,27,568.0,1.8,117.5,115.6,1.9,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630702,"Hardy, Jaden",Off,27,1274.0,7.0,119.2,111.8,7.4,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1642355,"James, Bronny",Off,27,1282.0,7.1,119.0,111.6,7.4,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1641751,"Kaluma, Arthur",Off,27,1301.0,5.7,118.3,112.3,6.0,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1631117,"Kessler, Walker",Off,27,472.0,-2.8,111.3,112.9,-1.6,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1631222,"LaRavia, Jake",Off,27,622.0,4.5,118.3,113.8,4.5,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1626172,"Looney, Kevon",Off,27,1250.0,7.7,119.1,111.2,7.9,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629020,"Vanderbilt, Jarred",On,20,211.0,-2.0,106.2,107.7,-1.5,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630533,"Williams, Ziaire",On,25,556.0,3.4,118.5,116.0,2.4,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1643418,"Carr, Cameron",Off,28,1294.0,6.3,118.9,112.3,6.6,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1643721,"Cooper, Carson",Off,16,740.0,4.3,115.0,110.3,4.6,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629029,"Dončić, Luka",Off,28,512.0,-4.4,108.7,113.4,-4.7,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629656,"Grimes, Quentin",Off,28,578.0,1.7,116.9,115.1,1.9,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630702,"Hardy, Jaden",Off,28,1322.0,7.0,119.0,111.6,7.4,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1642355,"James, Bronny",Off,28,1330.0,7.1,118.8,111.4,7.4,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1641751,"Kaluma, Arthur",Off,28,1349.0,5.8,118.2,112.1,6.0,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1631117,"Kessler, Walker",Off,28,485.0,-3.3,110.3,112.3,-2.0,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1631222,"LaRavia, Jake",Off,28,633.0,4.7,118.3,113.5,4.8,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1626172,"Looney, Kevon",Off,28,1298.0,7.7,118.9,111.0,7.9,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1643133,"Lovering, Lawson",Off,8,381.0,7.8,119.0,111.8,7.2,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630572,"Mamukelashvili, Sandro",Off,27,741.0,6.2,115.5,108.6,6.9,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1643024,"Mañon, Chris",Off,27,1294.0,6.3,118.6,111.9,6.7,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630572,"Mamukelashvili, Sandro",Off,28,770.0,6.7,115.8,108.2,7.5,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1643024,"Mañon, Chris",Off,28,1342.0,6.3,118.4,111.8,6.7,Los Angeles Lakers,Regular Season
 On/Off Court,1610612747,LAL,Los Angeles Lakers,1643758,"Okereke, AK",Off,5,240.0,9.6,122.5,112.3,10.2,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630559,"Reaves, Austin",Off,27,539.0,-1.5,108.8,111.1,-2.3,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629012,"Sexton, Collin",Off,27,849.0,9.9,120.4,110.6,9.8,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1642876,"Thiero, Adou",Off,27,1194.0,6.4,118.6,112.3,6.3,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629680,"Thybulle, Matisse",Off,27,665.0,7.1,118.0,111.9,6.1,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1629020,"Vanderbilt, Jarred",Off,27,1101.0,7.1,118.9,112.3,6.6,Los Angeles Lakers,Regular Season
-On/Off Court,1610612747,LAL,Los Angeles Lakers,1630533,"Williams, Ziaire",Off,27,777.0,7.6,114.5,107.6,6.9,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630559,"Reaves, Austin",Off,28,551.0,-1.1,108.7,110.4,-1.7,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629012,"Sexton, Collin",Off,28,874.0,9.9,120.5,110.8,9.7,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1642876,"Thiero, Adou",Off,28,1242.0,6.5,118.4,112.1,6.3,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629680,"Thybulle, Matisse",Off,28,713.0,7.1,117.7,111.6,6.2,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1629020,"Vanderbilt, Jarred",Off,28,1138.0,7.3,119.0,112.2,6.7,Los Angeles Lakers,Regular Season
+On/Off Court,1610612747,LAL,Los Angeles Lakers,1630533,"Williams, Ziaire",Off,28,793.0,7.5,114.4,107.4,7.0,Los Angeles Lakers,Regular Season
 On/Off Court,1610612748,MIA,Miami Heat,1628389,"Adebayo, Bam",On,27,902.0,4.7,117.1,112.8,4.3,Miami Heat,Regular Season
 On/Off Court,1610612748,MIA,Miami Heat,203507,"Antetokounmpo, Giannis",On,25,807.0,6.4,117.1,111.4,5.7,Miami Heat,Regular Season
 On/Off Court,1610612748,MIA,Miami Heat,1643553,"Conwell, Ryan",On,25,502.0,1.5,114.3,113.1,1.2,Miami Heat,Regular Season
@@ -573,38 +576,38 @@ On/Off Court,1610612752,NYK,New York Knicks,1629013,"Shamet, Landry",Off,28,582.
 On/Off Court,1610612752,NYK,New York Knicks,1626157,"Towns, Karl-Anthony",Off,28,498.0,-7.5,99.7,107.7,-8.0,New York Knicks,Regular Season
 On/Off Court,1610612752,NYK,New York Knicks,1630164,"Wiseman, James",Off,28,1177.0,4.4,115.7,111.2,4.5,New York Knicks,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1631094,"Banchero, Paolo",On,2,68.0,-14.2,103.3,118.2,-14.9,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1630217,"Bane, Desmond",On,25,856.0,1.7,112.6,110.9,1.7,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1629048,"Bitadze, Goga",On,24,449.0,5.9,115.1,107.0,8.1,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1641710,"Black, Anthony",On,22,689.0,-2.5,111.6,113.4,-1.8,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1630217,"Bane, Desmond",On,26,891.0,1.1,112.1,110.9,1.2,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1629048,"Bitadze, Goga",On,25,472.0,4.5,113.0,106.5,6.6,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1641710,"Black, Anthony",On,23,714.0,-2.8,111.1,113.5,-2.3,Orlando Magic,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1631288,"Cain, Jamal",On,20,249.0,-12.7,100.0,112.0,-12.0,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1628976,"Carter Jr., Wendell",On,25,787.0,0.2,111.2,110.2,1.0,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1628976,"Carter Jr., Wendell",On,26,822.0,0.0,111.1,110.4,0.7,Orlando Magic,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1628975,"Carter, Jevon",On,21,284.0,0.3,110.3,107.7,2.7,Orlando Magic,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1630658,"Castleton, Colin",On,6,20.0,14.1,109.5,90.9,18.6,Orlando Magic,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1631457,"Morales, Alex",On,13,118.0,-0.4,109.6,106.8,2.8,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1629645,"Porter Jr., Kevin",On,7,125.0,5.8,111.6,105.4,6.2,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1629645,"Porter Jr., Kevin",On,8,148.0,5.5,111.0,104.6,6.3,Orlando Magic,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1642859,"Richardson, Jase",On,18,266.0,-3.6,104.9,108.0,-3.0,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1630591,"Suggs, Jalen",On,18,513.0,1.2,111.7,109.1,2.6,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,202696,"Vučević, Nikola",On,23,307.0,-8.3,107.1,115.4,-8.3,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1630591,"Suggs, Jalen",On,19,545.0,0.4,110.7,108.9,1.8,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,202696,"Vučević, Nikola",On,24,338.0,-7.4,107.7,115.1,-7.5,Orlando Magic,Regular Season
 On/Off Court,1610612753,ORL,Orlando Magic,1630532,"Wagner, Franz",On,23,818.0,3.2,113.0,109.8,3.2,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1641783,"da Silva, Tristan",On,24,715.0,1.2,113.6,112.1,1.5,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1631094,"Banchero, Paolo",Off,26,1185.0,0.8,113.2,111.7,1.5,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1630217,"Bane, Desmond",Off,26,397.0,-3.6,107.5,110.0,-2.4,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1629048,"Bitadze, Goga",Off,26,804.0,-3.3,109.3,112.2,-3.0,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1641710,"Black, Anthony",Off,26,564.0,3.1,110.0,106.8,3.2,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1631288,"Cain, Jamal",Off,26,1004.0,3.2,114.7,111.3,3.4,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1628976,"Carter Jr., Wendell",Off,26,466.0,-0.3,111.2,110.1,1.1,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1628975,"Carter, Jevon",Off,26,969.0,-0.1,112.4,112.0,0.4,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1630658,"Castleton, Colin",Off,26,1233.0,-0.2,112.8,112.4,0.3,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1628371,"Isaac, Jonathan",Off,26,1253.0,0.0,112.8,112.2,0.5,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1631457,"Morales, Alex",Off,26,1135.0,0.0,112.9,112.2,0.7,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1643593,"Nelson, Izaiyah",Off,26,1253.0,0.0,112.8,112.2,0.5,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1642869,"Penda, Noah",Off,26,1253.0,0.0,112.8,112.2,0.5,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1629645,"Porter Jr., Kevin",Off,9,307.0,10.8,119.3,107.2,12.1,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1642859,"Richardson, Jase",Off,26,987.0,1.0,114.0,112.5,1.5,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1630591,"Suggs, Jalen",Off,26,740.0,-0.8,111.4,112.3,-0.9,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,202696,"Vučević, Nikola",Off,26,946.0,2.7,113.2,109.8,3.4,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1630532,"Wagner, Franz",Off,26,435.0,-6.0,107.5,111.1,-3.6,Orlando Magic,Regular Season
-On/Off Court,1610612753,ORL,Orlando Magic,1641783,"da Silva, Tristan",Off,26,538.0,-1.6,107.2,108.3,-1.0,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1641783,"da Silva, Tristan",On,25,751.0,0.8,112.4,111.0,1.4,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1631094,"Banchero, Paolo",Off,27,1233.0,0.5,112.6,111.6,1.1,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1630217,"Bane, Desmond",Off,27,410.0,-3.3,107.2,109.2,-2.0,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1629048,"Bitadze, Goga",Off,27,829.0,-3.0,109.6,112.3,-2.8,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1641710,"Black, Anthony",Off,27,587.0,2.8,109.4,106.4,3.0,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1631288,"Cain, Jamal",Off,27,1052.0,2.6,114.0,111.1,2.9,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1628976,"Carter Jr., Wendell",Off,27,479.0,-0.8,110.0,109.3,0.6,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1628975,"Carter, Jevon",Off,27,1017.0,-0.5,111.8,111.8,0.0,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1630658,"Castleton, Colin",Off,27,1281.0,-0.5,112.3,112.2,0.0,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1628371,"Isaac, Jonathan",Off,27,1301.0,-0.3,112.3,112.1,0.2,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1631457,"Morales, Alex",Off,27,1183.0,-0.3,112.3,112.0,0.4,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1643593,"Nelson, Izaiyah",Off,27,1301.0,-0.3,112.3,112.1,0.2,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1642869,"Penda, Noah",Off,27,1301.0,-0.3,112.3,112.1,0.2,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1629645,"Porter Jr., Kevin",Off,10,332.0,8.5,116.9,107.4,9.5,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1642859,"Richardson, Jase",Off,27,1035.0,0.6,113.4,112.3,1.1,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1630591,"Suggs, Jalen",Off,27,756.0,-0.8,111.3,112.1,-0.9,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,202696,"Vučević, Nikola",Off,27,963.0,2.2,112.4,109.5,2.9,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1630532,"Wagner, Franz",Off,27,483.0,-6.2,106.7,110.8,-4.1,Orlando Magic,Regular Season
+On/Off Court,1610612753,ORL,Orlando Magic,1641783,"da Silva, Tristan",Off,27,550.0,-1.8,107.7,108.9,-1.2,Orlando Magic,Regular Season
 On/Off Court,1610612754,IND,Indiana Pacers,1641738,"Brown, Kobe",On,10,95.0,3.0,110.8,108.4,2.4,Indiana Pacers,Regular Season
 On/Off Court,1610612754,IND,Indiana Pacers,1630169,"Haliburton, Tyrese",On,8,213.0,13.0,116.4,105.4,11.0,Indiana Pacers,Regular Season
 On/Off Court,1610612754,IND,Indiana Pacers,1630643,"Huff, Jay",On,22,302.0,-2.5,104.3,105.6,-1.3,Indiana Pacers,Regular Season
@@ -706,39 +709,39 @@ On/Off Court,1610612756,PHX,Phoenix Suns,1641871,"Reath, Duop",Off,27,1262.0,-1.
 On/Off Court,1610612756,PHX,Phoenix Suns,1630311,"Spencer, Pat",Off,27,1275.0,-1.6,115.9,116.9,-1.1,Phoenix Suns,Regular Season
 On/Off Court,1610612756,PHX,Phoenix Suns,1631166,"Timme, Drew",Off,27,1298.0,-1.2,115.5,116.3,-0.7,Phoenix Suns,Regular Season
 On/Off Court,1610612756,PHX,Phoenix Suns,1631109,"Williams, Mark",Off,27,1301.0,-1.2,115.5,116.3,-0.8,Phoenix Suns,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1630166,"Avdija, Deni",On,25,823.0,7.5,117.4,110.4,6.9,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1641739,"Camara, Toumani",On,27,853.0,5.4,114.5,109.0,5.6,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1630166,"Avdija, Deni",On,26,862.0,7.9,117.1,109.9,7.2,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1641739,"Camara, Toumani",On,28,893.0,5.4,114.6,109.1,5.6,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,1642382,"Carlson, Branden",On,18,143.0,-3.7,101.0,101.6,-0.6,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1631321,"Cissoko, Sidy",On,27,695.0,-8.8,102.2,109.7,-7.5,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1642270,"Clingan, Donovan",On,27,743.0,7.5,115.6,108.5,7.1,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1631321,"Cissoko, Sidy",On,28,709.0,-8.3,102.3,109.3,-7.0,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1642270,"Clingan, Donovan",On,28,774.0,7.7,115.6,108.4,7.1,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,1642905,"Hansen, Yang",On,11,92.0,-3.6,90.8,94.4,-3.6,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1630703,"Henderson, Scoot",On,27,674.0,1.9,108.4,107.4,1.0,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,201950,"Holiday, Jrue",On,22,617.0,7.1,117.3,110.9,6.4,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1643257,"Kent, Jayson",On,16,231.0,-5.0,104.9,108.6,-3.8,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1630703,"Henderson, Scoot",On,28,703.0,2.3,108.8,107.5,1.3,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,201950,"Holiday, Jrue",On,23,651.0,8.2,117.9,110.3,7.6,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1643257,"Kent, Jayson",On,17,249.0,-5.6,104.5,108.8,-4.2,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,1630249,"Krejčí, Vít",On,7,72.0,1.3,105.7,105.8,-0.1,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,203081,"Lillard, Damian",On,18,538.0,13.2,117.5,106.6,10.9,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1629630,"Morant, Ja",On,12,361.0,3.6,114.9,112.4,2.5,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1629630,"Morant, Ja",On,13,400.0,3.7,115.0,112.5,2.5,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,1630695,"Potter, Micah",On,17,147.0,-1.0,97.8,99.4,-1.6,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,1642910,"Tonje, John",On,8,31.0,-13.9,106.0,119.4,-13.4,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1629057,"Williams III, Robert",On,21,346.0,-2.9,110.8,115.7,-4.9,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1629057,"Williams III, Robert",On,22,367.0,-2.9,111.0,115.6,-4.5,Portland Trail Blazers,Regular Season
 On/Off Court,1610612757,POR,Portland Trail Blazers,1642959,"Youngblood, Chris",On,11,113.0,-5.5,107.4,111.4,-4.0,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1630166,"Avdija, Deni",Off,27,473.0,-4.6,102.5,105.9,-3.4,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1641739,"Camara, Toumani",Off,27,443.0,-1.3,108.0,110.4,-2.4,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1642382,"Carlson, Branden",Off,27,1153.0,4.0,114.8,111.0,3.8,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1631321,"Cissoko, Sidy",Off,27,601.0,16.9,121.9,107.0,15.0,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1642270,"Clingan, Donovan",Off,27,553.0,-2.8,105.4,109.2,-3.7,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1642905,"Hansen, Yang",Off,27,1204.0,3.6,115.5,111.6,3.9,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1630703,"Henderson, Scoot",Off,27,622.0,4.4,115.0,111.0,4.0,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,201950,"Holiday, Jrue",Off,27,679.0,-0.5,107.4,108.0,-0.6,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1643257,"Kent, Jayson",Off,27,1065.0,4.9,114.5,110.2,4.4,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1630249,"Krejčí, Vít",Off,27,1224.0,3.2,114.0,110.6,3.4,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,203081,"Lillard, Damian",Off,27,758.0,-4.1,108.2,111.5,-3.2,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1629630,"Morant, Ja",Off,27,935.0,2.9,111.6,108.8,2.8,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1630695,"Potter, Micah",Off,27,1149.0,3.6,115.5,111.5,4.0,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1631101,"Sharpe, Shaedon",Off,27,1296.0,3.1,113.8,110.6,3.2,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1642910,"Tonje, John",Off,27,1265.0,3.5,113.9,110.3,3.5,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1629057,"Williams III, Robert",Off,27,950.0,5.3,111.9,106.9,5.0,Portland Trail Blazers,Regular Season
-On/Off Court,1610612757,POR,Portland Trail Blazers,1642959,"Youngblood, Chris",Off,27,1183.0,3.9,114.0,110.1,3.8,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1630166,"Avdija, Deni",Off,28,487.0,-4.6,103.1,106.3,-3.2,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1641739,"Camara, Toumani",Off,28,456.0,-0.5,108.1,109.8,-1.7,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1642382,"Carlson, Branden",Off,28,1206.0,4.2,114.9,110.9,4.0,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1631321,"Cissoko, Sidy",Off,28,640.0,16.3,121.7,107.3,14.4,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1642270,"Clingan, Donovan",Off,28,575.0,-2.5,105.8,109.1,-3.4,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1642905,"Hansen, Yang",Off,28,1257.0,3.9,115.6,111.5,4.1,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1630703,"Henderson, Scoot",Off,28,646.0,4.6,115.0,110.7,4.3,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,201950,"Holiday, Jrue",Off,28,698.0,-1.1,107.0,108.3,-1.4,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1643257,"Kent, Jayson",Off,28,1100.0,5.4,114.9,110.0,4.9,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1630249,"Krejčí, Vít",Off,28,1277.0,3.5,114.1,110.5,3.6,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,203081,"Lillard, Damian",Off,28,811.0,-3.1,108.8,111.3,-2.5,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1629630,"Morant, Ja",Off,28,949.0,3.2,111.7,108.4,3.3,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1630695,"Potter, Micah",Off,28,1202.0,3.9,115.6,111.4,4.2,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1631101,"Sharpe, Shaedon",Off,28,1349.0,3.4,114.0,110.5,3.4,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1642910,"Tonje, John",Off,28,1318.0,3.8,114.0,110.2,3.8,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1629057,"Williams III, Robert",Off,28,982.0,5.7,111.9,106.8,5.2,Portland Trail Blazers,Regular Season
+On/Off Court,1610612757,POR,Portland Trail Blazers,1642959,"Youngblood, Chris",Off,28,1236.0,4.2,114.1,110.0,4.1,Portland Trail Blazers,Regular Season
 On/Off Court,1610612758,SAC,Sacramento Kings,1630173,"Achiuwa, Precious",On,23,537.0,-15.2,104.7,118.8,-14.1,Sacramento Kings,Regular Season
 On/Off Court,1610612758,SAC,Sacramento Kings,1643411,"Acuff Jr., Darius",On,26,959.0,-10.4,107.8,118.2,-10.4,Sacramento Kings,Regular Season
 On/Off Court,1610612758,SAC,Sacramento Kings,1641778,"Black, Leaky",On,22,370.0,-10.6,101.5,112.4,-10.8,Sacramento Kings,Regular Season
@@ -1029,37 +1032,37 @@ On/Off Court,1610612765,DET,Detroit Pistons,1630194,"Reed, Paul",Off,27,777.0,-1
 On/Off Court,1610612765,DET,Detroit Pistons,1629130,"Robinson, Duncan",Off,27,709.0,0.1,107.1,105.7,1.4,Detroit Pistons,Regular Season
 On/Off Court,1610612765,DET,Detroit Pistons,1642449,"Smith, Tolu",Off,27,1140.0,5.7,113.7,108.2,5.4,Detroit Pistons,Regular Season
 On/Off Court,1610612765,DET,Detroit Pistons,1641709,"Thompson, Ausar",Off,27,527.0,6.0,110.0,106.9,3.1,Detroit Pistons,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1628960,"Allen, Grayson",On,22,620.0,-5.2,109.2,115.4,-6.1,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1643515,"Anderson, Christian",On,25,406.0,0.7,108.4,108.6,-0.2,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1631217,"Diabaté, Moussa",On,23,683.0,-7.7,103.7,110.5,-6.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1628960,"Allen, Grayson",On,23,659.0,-5.1,108.8,114.8,-6.0,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1643515,"Anderson, Christian",On,26,420.0,-1.3,107.8,109.9,-2.1,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1631217,"Diabaté, Moussa",On,24,719.0,-7.5,104.0,110.7,-6.7,Charlotte Hornets,Regular Season
 On/Off Court,1610612766,CHA,Charlotte Hornets,1641790,"Hall, PJ",On,2,11.0,-46.1,73.9,127.3,-53.4,Charlotte Hornets,Regular Season
 On/Off Court,1610612766,CHA,Charlotte Hornets,1642883,"James, Sion",On,26,573.0,-9.2,102.7,111.3,-8.6,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1641750,"Kalkbrenner, Ryan",On,25,442.0,4.1,115.7,111.9,3.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1641750,"Kalkbrenner, Ryan",On,26,459.0,3.0,114.8,112.3,2.5,Charlotte Hornets,Regular Season
 On/Off Court,1610612766,CHA,Charlotte Hornets,1642851,"Knueppel, Kon",On,1,6.0,-16.4,70.0,100.0,-30.0,Charlotte Hornets,Regular Season
 On/Off Court,1610612766,CHA,Charlotte Hornets,1642862,"McNeeley, Liam",On,10,80.0,-17.3,96.3,117.0,-20.7,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1641706,"Miller, Brandon",On,24,747.0,-2.4,108.7,110.8,-2.1,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1641706,"Miller, Brandon",On,25,786.0,-2.6,108.9,111.3,-2.4,Charlotte Hornets,Regular Season
 On/Off Court,1610612766,CHA,Charlotte Hornets,1626220,"O'Neale, Royce",On,18,349.0,-9.6,102.9,113.4,-10.4,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1629675,"Reid, Naz",On,26,849.0,-4.2,107.9,112.5,-4.6,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1642275,"Salaün, Tidjane",On,22,290.0,-7.8,105.2,111.5,-6.4,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,203471,"Schröder, Dennis",On,15,375.0,-2.0,109.2,111.5,-2.3,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1629675,"Reid, Naz",On,27,892.0,-4.5,107.8,112.7,-4.9,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1642275,"Salaün, Tidjane",On,23,302.0,-6.2,106.5,110.9,-4.4,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,203471,"Schröder, Dennis",On,16,391.0,-1.5,108.7,110.2,-1.5,Charlotte Hornets,Regular Season
 On/Off Court,1610612766,CHA,Charlotte Hornets,1643419,"Steinbach, Hannes",On,8,93.0,-33.0,90.6,125.3,-34.6,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1629632,"White, Coby",On,18,463.0,-1.9,111.5,112.7,-1.2,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1629684,"Williams, Grant",On,13,277.0,-4.2,110.8,116.0,-5.2,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1642369,"Ajayi, Michael",Off,26,1253.0,-4.9,109.2,114.3,-5.1,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1628960,"Allen, Grayson",Off,26,633.0,-4.6,105.8,110.0,-4.2,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1643515,"Anderson, Christian",Off,26,847.0,-7.5,107.2,114.5,-7.3,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1643573,"Boswell, Kylan",Off,26,1253.0,-4.9,109.2,114.3,-5.1,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1631217,"Diabaté, Moussa",Off,26,570.0,-1.5,111.8,114.8,-2.9,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1641790,"Hall, PJ",Off,26,1242.0,-4.5,109.5,114.2,-4.7,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1642883,"James, Sion",Off,26,680.0,-1.2,110.9,113.0,-2.2,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1641750,"Kalkbrenner, Ryan",Off,26,811.0,-9.8,103.2,112.4,-9.2,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1642851,"Knueppel, Kon",Off,26,1247.0,-4.8,109.4,114.4,-5.0,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1642862,"McNeeley, Liam",Off,26,1173.0,-4.0,109.7,114.0,-4.3,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1641706,"Miller, Brandon",Off,26,506.0,-8.4,106.3,114.3,-8.0,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1626220,"O'Neale, Royce",Off,26,904.0,-3.0,109.9,113.3,-3.4,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1629675,"Reid, Naz",Off,26,404.0,-6.3,107.3,113.1,-5.8,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1642275,"Salaün, Tidjane",Off,26,963.0,-4.0,108.9,113.6,-4.8,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,203471,"Schröder, Dennis",Off,26,878.0,-6.1,107.4,113.4,-5.9,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1643419,"Steinbach, Hannes",Off,26,1160.0,-2.6,110.4,113.3,-2.9,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1629632,"White, Coby",Off,26,790.0,-6.6,105.8,112.8,-7.0,Charlotte Hornets,Regular Season
-On/Off Court,1610612766,CHA,Charlotte Hornets,1629684,"Williams, Grant",Off,26,976.0,-5.1,107.1,112.5,-5.4,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1629632,"White, Coby",On,19,499.0,-2.6,111.5,113.7,-2.1,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1629684,"Williams, Grant",On,14,290.0,-5.6,109.9,116.1,-6.1,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1642369,"Ajayi, Michael",Off,27,1306.0,-5.1,109.2,114.5,-5.3,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1628960,"Allen, Grayson",Off,27,647.0,-5.0,106.0,110.7,-4.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1643515,"Anderson, Christian",Off,27,886.0,-6.9,107.4,113.9,-6.5,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1643573,"Boswell, Kylan",Off,27,1306.0,-5.1,109.2,114.5,-5.3,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1631217,"Diabaté, Moussa",Off,27,587.0,-2.0,111.3,115.0,-3.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1641790,"Hall, PJ",Off,27,1295.0,-4.7,109.4,114.3,-4.9,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1642883,"James, Sion",Off,27,733.0,-1.8,110.7,113.4,-2.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1641750,"Kalkbrenner, Ryan",Off,27,847.0,-9.5,103.4,112.5,-9.1,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1642851,"Knueppel, Kon",Off,27,1300.0,-5.0,109.3,114.5,-5.2,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1642862,"McNeeley, Liam",Off,27,1226.0,-4.3,109.7,114.2,-4.5,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1641706,"Miller, Brandon",Off,27,520.0,-8.8,105.9,114.0,-8.1,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1626220,"O'Neale, Royce",Off,27,957.0,-3.4,109.8,113.5,-3.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1629675,"Reid, Naz",Off,27,414.0,-6.3,107.4,113.0,-5.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1642275,"Salaün, Tidjane",Off,27,1004.0,-4.7,108.5,114.0,-5.5,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,203471,"Schröder, Dennis",Off,27,915.0,-6.6,107.6,114.1,-6.4,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1643419,"Steinbach, Hannes",Off,27,1213.0,-2.9,110.3,113.5,-3.2,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1629632,"White, Coby",Off,27,807.0,-6.6,105.6,112.3,-6.7,Charlotte Hornets,Regular Season
+On/Off Court,1610612766,CHA,Charlotte Hornets,1629684,"Williams, Grant",Off,27,1016.0,-4.9,107.4,112.6,-5.2,Charlotte Hornets,Regular Season
