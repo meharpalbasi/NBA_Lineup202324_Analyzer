@@ -1,31 +1,31 @@
 TeamID,TeamCity,TeamName,Conference,Division,ConferenceRecord,PlayoffRank,WINS,LOSSES,WinPCT,HOME,ROAD,L10,STREAK,GB,TEAM_ABBREVIATION,SEASON_TYPE
 1610612738,Boston,Celtics,East,Atlantic,18-3 ,1,21,8,0.724,11-2,10-6,9-1,W 9,0.0,BOS,Regular Season
-1610612759,San Antonio,Spurs,West,Southwest,19-3 ,1,24,6,0.8,11-4,13-2,8-2,W 1,0.0,SAS,Regular Season
-1610612747,Los Angeles,Lakers,West,Pacific,16-6 ,2,22,6,0.786,9-3,13-3,7-3,W 4,1.0,LAL,Regular Season
-1610612755,Philadelphia,76ers,East,Atlantic,16-7 ,2,19,9,0.679,11-5,8-4,5-5,W 1,1.5,PHI,Regular Season
-1610612748,Miami,Heat,East,Southeast,12-4 ,3,19,9,0.679,12-3,7-6,8-2,W 2,1.5,MIA,Regular Season
-1610612745,Houston,Rockets,West,Southwest,12-4 ,3,21,8,0.724,14-2,7-6,7-3,L 1,2.5,HOU,Regular Season
+1610612759,San Antonio,Spurs,West,Southwest,19-3 ,1,25,6,0.806,12-4,13-2,8-2,W 2,0.0,SAS,Regular Season
+1610612747,Los Angeles,Lakers,West,Pacific,16-6 ,2,23,6,0.793,10-3,13-3,8-2,W 5,1.0,LAL,Regular Season
+1610612748,Miami,Heat,East,Southeast,13-4 ,2,20,9,0.69,13-3,7-6,8-2,W 3,1.0,MIA,Regular Season
+1610612755,Philadelphia,76ers,East,Atlantic,16-8 ,3,19,10,0.655,11-5,8-5,4-6,L 1,2.0,PHI,Regular Season
+1610612745,Houston,Rockets,West,Southwest,12-4 ,3,21,8,0.724,14-2,7-6,7-3,L 1,3.0,HOU,Regular Season
 1610612737,Atlanta,Hawks,East,Southeast,14-5 ,4,17,11,0.607,7-6,10-5,5-5,L 1,3.5,ATL,Regular Season
-1610612750,Minnesota,Timberwolves,West,Northwest,15-6 ,4,20,9,0.69,10-6,10-3,6-4,L 2,3.5,MIN,Regular Season
-1610612763,Memphis,Grizzlies,West,Southwest,12-8 ,5,19,11,0.633,8-8,11-3,4-6,L 2,5.0,MEM,Regular Season
+1610612750,Minnesota,Timberwolves,West,Northwest,15-7 ,4,20,10,0.667,10-7,10-3,6-4,L 3,4.5,MIN,Regular Season
+1610612763,Memphis,Grizzlies,West,Southwest,13-8 ,5,20,11,0.645,8-8,12-3,5-5,W 1,5.0,MEM,Regular Season
 1610612765,Detroit,Pistons,East,Central,12-10,5,16,12,0.571,7-7,9-5,4-6,L 1,4.5,DET,Regular Season
-1610612757,Portland,Trail Blazers,West,Northwest,13-9 ,6,17,11,0.607,7-6,10-5,5-5,W 2,6.0,POR,Regular Season
-1610612752,New York,Knicks,East,Atlantic,11-13,6,15,13,0.536,7-6,8-7,3-7,L 1,5.5,NYK,Regular Season
-1610612753,Orlando,Magic,East,Southeast,11-10,7,14,13,0.519,2-8,12-5,7-3,L 1,6.0,ORL,Regular Season
-1610612742,Dallas,Mavericks,West,Southwest,9-6  ,7,16,11,0.593,10-5,6-6,6-4,W 1,6.5,DAL,Regular Season
-1610612743,Denver,Nuggets,West,Northwest,10-8 ,8,14,12,0.538,5-6,8-6,4-6,L 2,8.0,DEN,Regular Season
-1610612761,Toronto,Raptors,East,Atlantic,8-8  ,8,12,16,0.429,7-8,5-8,5-5,W 2,8.5,TOR,Regular Season
-1610612760,Oklahoma City,Thunder,West,Northwest,9-7  ,9,15,13,0.536,8-4,7-9,5-5,W 1,8.0,OKC,Regular Season
-1610612741,Chicago,Bulls,East,Central,8-13 ,9,12,16,0.429,6-9,6-7,6-4,L 1,8.5,CHI,Regular Season
-1610612744,Golden State,Warriors,West,Pacific,10-11,10,15,13,0.536,10-2,5-11,5-5,W 1,8.0,GSW,Regular Season
-1610612754,Indiana,Pacers,East,Central,7-11 ,10,12,16,0.429,6-7,6-8,6-4,W 1,8.5,IND,Regular Season
-1610612756,Phoenix,Suns,West,Pacific,9-14 ,11,14,14,0.5,7-8,7-6,5-5,W 4,9.0,PHX,Regular Season
-1610612739,Cleveland,Cavaliers,East,Central,9-12 ,11,12,17,0.414,8-8,4-9,3-7,W 1,9.0,CLE,Regular Season
-1610612740,New Orleans,Pelicans,West,Southwest,7-17 ,12,8,22,0.267,4-13,4-9,2-8,L 4,16.0,NOP,Regular Season
-1610612751,Brooklyn,Nets,East,Atlantic,7-13 ,12,10,18,0.357,3-10,7-8,6-4,W 1,10.5,BKN,Regular Season
-1610612762,Utah,Jazz,West,Northwest,6-18 ,13,7,23,0.233,3-12,4-11,4-6,L 5,17.0,UTA,Regular Season
-1610612764,Washington,Wizards,East,Southeast,10-16,13,10,19,0.345,5-8,5-11,3-7,L 1,11.0,WAS,Regular Season
-1610612766,Charlotte,Hornets,East,Southeast,7-13 ,14,9,18,0.333,7-9,2-9,5-5,L 1,11.0,CHA,Regular Season
-1610612746,LA,Clippers,West,Pacific,4-17 ,14,5,22,0.185,4-8,1-14,1-9,L 7,17.5,LAC,Regular Season
-1610612749,Milwaukee,Bucks,East,Central,3-15 ,15,5,25,0.167,4-12,1-13,3-7,L 7,16.5,MIL,Regular Season
-1610612758,Sacramento,Kings,West,Pacific,3-20 ,15,4,23,0.148,2-13,2-10,2-8,L 1,18.5,SAC,Regular Season
+1610612753,Orlando,Magic,East,Southeast,11-10,6,15,13,0.536,3-8,12-5,7-3,W 1,5.5,ORL,Regular Season
+1610612742,Dallas,Mavericks,West,Southwest,9-6  ,6,16,11,0.593,10-5,6-6,6-4,W 1,7.0,DAL,Regular Season
+1610612752,New York,Knicks,East,Atlantic,11-14,7,15,14,0.517,7-6,8-8,3-7,L 2,6.0,NYK,Regular Season
+1610612757,Portland,Trail Blazers,West,Northwest,13-9 ,7,17,12,0.586,7-6,10-6,4-6,L 1,7.0,POR,Regular Season
+1610612743,Denver,Nuggets,West,Northwest,11-8 ,8,15,12,0.556,5-6,9-6,4-6,W 1,8.0,DEN,Regular Season
+1610612739,Cleveland,Cavaliers,East,Central,10-12,8,13,17,0.433,9-8,4-9,4-6,W 2,8.5,CLE,Regular Season
+1610612760,Oklahoma City,Thunder,West,Northwest,9-7  ,9,15,13,0.536,8-4,7-9,5-5,W 1,8.5,OKC,Regular Season
+1610612761,Toronto,Raptors,East,Atlantic,8-8  ,9,12,16,0.429,7-8,5-8,5-5,W 2,8.5,TOR,Regular Season
+1610612741,Chicago,Bulls,East,Central,8-14 ,10,12,17,0.414,6-9,6-8,5-5,L 2,9.0,CHI,Regular Season
+1610612744,Golden State,Warriors,West,Pacific,10-11,10,15,13,0.536,10-2,5-11,5-5,W 1,8.5,GSW,Regular Season
+1610612754,Indiana,Pacers,East,Central,7-11 ,11,12,17,0.414,6-7,6-9,6-4,L 1,9.0,IND,Regular Season
+1610612756,Phoenix,Suns,West,Pacific,10-14,11,15,14,0.517,7-8,8-6,6-4,W 5,9.0,PHX,Regular Season
+1610612751,Brooklyn,Nets,East,Atlantic,7-13 ,12,11,18,0.379,4-10,7-8,6-4,W 2,10.0,BKN,Regular Season
+1610612740,New Orleans,Pelicans,West,Southwest,7-18 ,12,8,23,0.258,4-14,4-9,2-8,L 5,17.0,NOP,Regular Season
+1610612762,Utah,Jazz,West,Northwest,6-18 ,13,7,23,0.233,3-12,4-11,4-6,L 5,17.5,UTA,Regular Season
+1610612766,Charlotte,Hornets,East,Southeast,8-13 ,13,10,18,0.357,8-9,2-9,6-4,W 1,10.5,CHA,Regular Season
+1610612764,Washington,Wizards,East,Southeast,10-16,14,10,19,0.345,5-8,5-11,3-7,L 1,11.0,WAS,Regular Season
+1610612746,LA,Clippers,West,Pacific,4-18 ,14,5,23,0.179,4-9,1-14,1-9,L 8,18.5,LAC,Regular Season
+1610612749,Milwaukee,Bucks,East,Central,3-15 ,15,5,26,0.161,4-12,1-14,2-8,L 8,17.0,MIL,Regular Season
+1610612758,Sacramento,Kings,West,Pacific,3-20 ,15,4,24,0.143,2-13,2-11,2-8,L 2,19.5,SAC,Regular Season
