@@ -1,83 +1,93 @@
 GROUP_ID,PLAYERS,TEAM_ABBREVIATION,POSS_OFF,POSS_DEF,NET_ACTUAL,NET_EXPECTED,CHEMISTRY,SEASON,SEASON_TYPE
--203932-203999-1627750-1631128-1642350-,A. Gordon - N. Jokić - J. Murray - C. Braun - T. Brazile,DEN,108,111,38.2,4.9,33.3,2026-27,Regular Season
+-201143-1630314-1630611-1641764-1642865-,A. Horford - B. Williams - G. Santos - B. Podziemski - Y. Lendeborg,GSW,102,102,35.6,-1.7,37.3,2026-27,Regular Season
+-203932-203999-1627750-1631128-1642350-,A. Gordon - N. Jokić - J. Murray - C. Braun - T. Brazile,DEN,108,111,38.2,5.2,33.0,2026-27,Regular Season
+-1629029-1629656-1630559-1631117-1631222-,L. Dončić - Q. Grimes - A. Reaves - W. Kessler - J. LaRavia,LAL,103,102,34.3,5.1,29.2,2026-27,Regular Season
 -201950-203081-1630166-1641739-1642270-,J. Holiday - D. Lillard - D. Avdija - T. Camara - D. Clingan,POR,121,105,32.2,3.4,28.8,2026-27,Regular Season
--201935-1628378-1628386-1630241-1630596-,J. Harden - D. Mitchell - J. Allen - S. Merrill - E. Mobley,CLE,120,119,21.2,-2.8,24.0,2026-27,Regular Season
--1627734-1629631-1631099-1643411-1643567-,D. Sabonis - D. Hunter - K. Murray - D. Acuff Jr. - E. Sharp,SAC,105,102,16.2,-6.4,22.6,2026-27,Regular Season
--1628368-1630170-1641705-1642264-1642844-,D. Fox - D. Vassell - V. Wembanyama - S. Castle - D. Harper,SAS,320,318,34.1,12.8,21.3,2026-27,Regular Season
--1628964-1630182-1641718-1642846-1643408-,M. Bamba - J. Green - K. George - A. Bailey - D. Peterson,UTA,123,125,15.1,-5.6,20.8,2026-27,Regular Season
--2544-203954-1630178-1631230-1642845-,L. James - J. Embiid - T. Maxey - D. Barlow - V. Edgecombe,PHI,137,137,17.7,-0.9,18.5,2026-27,Regular Season
--202681-1628997-1629023-1629655-1642843-,K. Irving - C. Martin - P. Washington - D. Gafford - C. Flagg,DAL,156,157,22.2,4.5,17.7,2026-27,Regular Season
--203497-1630162-1630163-1630183-1630228-,R. Gobert - A. Edwards - L. Ball - J. McDaniels - J. Kuminga,MIN,121,119,23.8,6.3,17.5,2026-27,Regular Season
--1626164-1628415-1628970-1631221-1642863-,D. Booker - D. Brooks - M. Bridges - C. Gillespie - K. Maluach,PHX,170,165,14.3,-2.9,17.1,2026-27,Regular Season
--1628381-1628989-1630198-1641709-1642450-,J. Collins - K. Huerter - I. Joe - A. Thompson - D. Jenkins,DET,110,104,17.4,1.1,16.3,2026-27,Regular Season
--1629637-1630182-1641718-1642846-1643408-,J. Hayes - J. Green - K. George - A. Bailey - D. Peterson,UTA,139,141,9.8,-6.3,16.1,2026-27,Regular Season
--202331-1628369-1628401-1629674-1641775-,P. George - J. Tatum - D. White - N. Queta - J. Walsh,BOS,163,169,24.3,9.5,14.7,2026-27,Regular Season
+-1627734-1629631-1631099-1643411-1643567-,D. Sabonis - D. Hunter - K. Murray - D. Acuff Jr. - E. Sharp,SAC,105,102,16.2,-7.6,23.8,2026-27,Regular Season
+-1628368-1630170-1641705-1642264-1642844-,D. Fox - D. Vassell - V. Wembanyama - S. Castle - D. Harper,SAS,320,318,34.1,12.1,22.0,2026-27,Regular Season
+-1628964-1630182-1641718-1642846-1643408-,M. Bamba - J. Green - K. George - A. Bailey - D. Peterson,UTA,123,125,15.1,-5.4,20.6,2026-27,Regular Season
+-201935-1628378-1628386-1630241-1630596-,J. Harden - D. Mitchell - J. Allen - S. Merrill - E. Mobley,CLE,199,200,20.2,-0.0,20.2,2026-27,Regular Season
+-203924-1631200-1641744-1642285-1642907-,J. Grant - K. Murray - Z. Edey - C. Spencer - C. Coward,MEM,104,101,27.5,8.4,19.1,2026-27,Regular Season
+-2544-203954-1630178-1631230-1642845-,L. James - J. Embiid - T. Maxey - D. Barlow - V. Edgecombe,PHI,137,137,17.7,-1.1,18.8,2026-27,Regular Season
+-203497-1630162-1630163-1630183-1630228-,R. Gobert - A. Edwards - L. Ball - J. McDaniels - J. Kuminga,MIN,121,119,23.8,5.5,18.3,2026-27,Regular Season
+-1628381-1628989-1630198-1641709-1642450-,J. Collins - K. Huerter - I. Joe - A. Thompson - D. Jenkins,DET,131,122,18.5,0.3,18.2,2026-27,Regular Season
+-202331-1628369-1628401-1629011-1641775-,P. George - J. Tatum - D. White - M. Robinson - J. Walsh,BOS,143,146,25.5,8.1,17.3,2026-27,Regular Season
+-202331-1628369-1628401-1629674-1641775-,P. George - J. Tatum - D. White - N. Queta - J. Walsh,BOS,210,214,27.1,9.8,17.3,2026-27,Regular Season
+-202681-1628997-1629023-1629655-1642843-,K. Irving - C. Martin - P. Washington - D. Gafford - C. Flagg,DAL,156,157,22.2,4.9,17.3,2026-27,Regular Season
+-1626164-1628415-1628970-1631221-1642863-,D. Booker - D. Brooks - M. Bridges - C. Gillespie - K. Maluach,PHX,170,165,14.3,-2.7,17.0,2026-27,Regular Season
+-201939-203110-1630611-1641764-1642865-,S. Curry - D. Green - G. Santos - B. Podziemski - Y. Lendeborg,GSW,135,134,16.6,-0.1,16.7,2026-27,Regular Season
+-1629020-1629029-1629656-1630533-1630572-,J. Vanderbilt - L. Dončić - Q. Grimes - Z. Williams - S. Mamukelashvili,LAL,113,118,16.7,0.6,16.1,2026-27,Regular Season
+-1629656-1629680-1630559-1631117-1631222-,Q. Grimes - M. Thybulle - A. Reaves - W. Kessler - J. LaRavia,LAL,190,189,23.2,7.3,15.9,2026-27,Regular Season
+-1629637-1630182-1641718-1642846-1643408-,J. Hayes - J. Green - K. George - A. Bailey - D. Peterson,UTA,139,141,9.8,-5.8,15.6,2026-27,Regular Season
 -1626157-1628384-1628969-1628973-1629013-,K. Towns - O. Anunoby - M. Bridges - J. Brunson - L. Shamet,NYK,201,194,18.2,3.5,14.7,2026-27,Regular Season
--202331-1628369-1628401-1629011-1641775-,P. George - J. Tatum - D. White - M. Robinson - J. Walsh,BOS,137,140,21.4,6.8,14.6,2026-27,Regular Season
--1626167-1628398-1629639-1631170-1643415-,M. Turner - K. Kuzma - T. Herro - J. Jaquez Jr. - B. Burries,MIL,123,126,4.6,-9.4,13.9,2026-27,Regular Season
--1629652-1630557-1630598-1630700-1643544-,L. Dort - C. Kispert - A. Wiggins - D. Daniels - Z. Ejiofor,ATL,143,139,17.4,3.7,13.7,2026-27,Regular Season
--201935-1628378-1628386-1630241-1631212-,J. Harden - D. Mitchell - J. Allen - S. Merrill - P. Watson,CLE,124,120,11.9,-0.6,12.5,2026-27,Regular Season
--1629627-1630180-1630529-1642274-1642847-,Z. Williamson - S. Bey - H. Jones - Y. Missi - J. Fears,NOP,112,115,8.6,-3.8,12.4,2026-27,Regular Season
--1626157-1628404-1628969-1628973-1629013-,K. Towns - J. Hart - M. Bridges - J. Brunson - L. Shamet,NYK,145,150,16.2,4.3,11.9,2026-27,Regular Season
--201939-203110-1630611-1641764-1642865-,S. Curry - D. Green - G. Santos - B. Podziemski - Y. Lendeborg,GSW,103,103,11.1,-0.9,11.9,2026-27,Regular Season
--1629111-1629638-1629652-1630598-1643412-,J. Landale - N. Alexander-Walker - L. Dort - A. Wiggins - K. Flemings,ATL,138,139,8.3,-3.1,11.5,2026-27,Regular Season
--1629029-1629680-1630533-1630559-1631117-,L. Dončić - M. Thybulle - Z. Williams - A. Reaves - W. Kessler,LAL,132,132,19.8,8.4,11.4,2026-27,Regular Season
--203076-1629027-1642259-1642273-1643407-,A. Davis - T. Young - A. Sarr - K. George - A. Dybantsa,WAS,482,487,7.7,-3.4,11.1,2026-27,Regular Season
--1626167-1628398-1629639-1631157-1631170-,M. Turner - K. Kuzma - T. Herro - R. Rollins - J. Jaquez Jr.,MIL,330,329,5.5,-5.5,11.0,2026-27,Regular Season
--1627751-1630193-1630567-1642266-1643512-,J. Poeltl - I. Quickley - S. Barnes - J. Walter - A. Graves,TOR,185,186,10.2,-0.1,10.3,2026-27,Regular Season
--203932-203999-1627750-1629661-1631128-,A. Gordon - N. Jokić - J. Murray - C. Johnson - C. Braun,DEN,793,792,12.8,2.8,9.9,2026-27,Regular Season
+-1626167-1628398-1629639-1631170-1643415-,M. Turner - K. Kuzma - T. Herro - J. Jaquez Jr. - B. Burries,MIL,123,126,4.6,-9.1,13.7,2026-27,Regular Season
+-1629652-1630557-1630598-1630700-1643544-,L. Dort - C. Kispert - A. Wiggins - D. Daniels - Z. Ejiofor,ATL,143,139,17.4,3.8,13.6,2026-27,Regular Season
+-1629627-1630180-1630529-1642274-1642847-,Z. Williamson - S. Bey - H. Jones - Y. Missi - J. Fears,NOP,112,115,8.6,-4.9,13.5,2026-27,Regular Season
+-1629029-1629680-1630533-1630559-1631117-,L. Dončić - M. Thybulle - Z. Williams - A. Reaves - W. Kessler,LAL,132,132,19.8,7.1,12.8,2026-27,Regular Season
+-1626157-1628404-1628969-1628973-1629013-,K. Towns - J. Hart - M. Bridges - J. Brunson - L. Shamet,NYK,145,150,16.2,4.0,12.2,2026-27,Regular Season
+-1629029-1629680-1630559-1631117-1631222-,L. Dončić - M. Thybulle - A. Reaves - W. Kessler - J. LaRavia,LAL,315,316,17.1,5.1,11.9,2026-27,Regular Season
+-201935-1628378-1628386-1630241-1631212-,J. Harden - D. Mitchell - J. Allen - S. Merrill - P. Watson,CLE,124,120,11.9,0.4,11.5,2026-27,Regular Season
+-203076-1629027-1642259-1642273-1643407-,A. Davis - T. Young - A. Sarr - K. George - A. Dybantsa,WAS,535,539,8.0,-3.2,11.2,2026-27,Regular Season
+-1626167-1628398-1629639-1631157-1631170-,M. Turner - K. Kuzma - T. Herro - R. Rollins - J. Jaquez Jr.,MIL,330,329,5.5,-5.6,11.1,2026-27,Regular Season
+-1627751-1630193-1630567-1642266-1643512-,J. Poeltl - I. Quickley - S. Barnes - J. Walter - A. Graves,TOR,185,186,10.2,-0.9,11.0,2026-27,Regular Season
+-1629111-1629638-1629652-1630598-1643412-,J. Landale - N. Alexander-Walker - L. Dort - A. Wiggins - K. Flemings,ATL,138,139,8.3,-2.5,10.8,2026-27,Regular Season
 -1629660-1641744-1642377-1642907-1643409-,T. Jerome - Z. Edey - J. Wells - C. Coward - C. Boozer,MEM,204,203,16.3,6.4,9.9,2026-27,Regular Season
--1629638-1630168-1630552-1630598-1630700-,N. Alexander-Walker - O. Okongwu - J. Johnson - A. Wiggins - D. Daniels,ATL,184,183,10.2,0.8,9.5,2026-27,Regular Season
--201572-1627742-1627884-1629060-1629636-,B. Lopez - B. Ingram - D. Jones Jr. - R. Hachimura - D. Garland,LAC,263,267,4.7,-4.1,8.8,2026-27,Regular Season
--1628392-1628983-1629026-1642272-1642349-,I. Hartenstein - S. Gilgeous-Alexander - K. Williams - J. McCain - A. Mitchell,OKC,176,176,9.6,0.8,8.8,2026-27,Regular Season
--1629638-1629652-1630168-1630700-1643412-,N. Alexander-Walker - L. Dort - O. Okongwu - D. Daniels - K. Flemings,ATL,117,125,9.3,1.0,8.2,2026-27,Regular Season
--201142-1627832-1630578-1631095-1641708-,K. Durant - F. VanVleet - A. Sengun - J. Smith Jr. - A. Thompson,HOU,567,563,16.1,8.3,7.8,2026-27,Regular Season
--1628976-1630217-1630532-1641710-1641783-,W. Carter Jr. - D. Bane - F. Wagner - A. Black - T. da Silva,ORL,141,136,8.2,0.7,7.6,2026-27,Regular Season
--1626181-1630171-1630188-1630581-1641824-,N. Powell - I. Okoro - J. Smith - J. Giddey - M. Buzelis,CHI,225,227,4.0,-3.6,7.6,2026-27,Regular Season
--1629029-1629680-1630559-1631117-1631222-,L. Dončić - M. Thybulle - A. Reaves - W. Kessler - J. LaRavia,LAL,272,273,12.7,5.2,7.5,2026-27,Regular Season
--202691-203507-1628389-1630558-1641796-,K. Thompson - G. Antetokounmpo - B. Adebayo - D. Mitchell - P. Larsson,MIA,432,403,10.3,3.4,6.9,2026-27,Regular Season
--1629008-1629627-1630224-1642274-1642847-,M. Porter Jr. - Z. Williamson - J. Green - Y. Missi - J. Fears,NOP,123,121,3.8,-2.9,6.7,2026-27,Regular Season
--203468-1629638-1630168-1630552-1630700-,C. McCollum - N. Alexander-Walker - O. Okongwu - J. Johnson - D. Daniels,ATL,309,304,6.5,0.2,6.3,2026-27,Regular Season
--1628976-1630217-1630532-1630591-1641710-,W. Carter Jr. - D. Bane - F. Wagner - J. Suggs - A. Black,ORL,155,155,6.4,0.2,6.2,2026-27,Regular Season
--1629656-1629680-1630559-1631117-1631222-,Q. Grimes - M. Thybulle - A. Reaves - W. Kessler - J. LaRavia,LAL,155,152,14.2,8.6,5.7,2026-27,Regular Season
--1628976-1629048-1630217-1630532-1630591-,W. Carter Jr. - G. Bitadze - D. Bane - F. Wagner - J. Suggs,ORL,109,105,7.8,2.6,5.2,2026-27,Regular Season
--1628960-1629632-1629675-1631217-1641706-,G. Allen - C. White - N. Reid - M. Diabaté - B. Miller,CHA,158,155,-0.5,-5.3,4.8,2026-27,Regular Season
--203944-1629008-1630549-1642874-1643414-,J. Randle - M. Porter Jr. - D. Sharpe - D. Wolf - M. Brown Jr.,BKN,240,225,3.8,-0.5,4.3,2026-27,Regular Season
--1629630-1630166-1631321-1641739-1642270-,J. Morant - D. Avdija - S. Cissoko - T. Camara - D. Clingan,POR,105,104,3.7,-0.5,4.2,2026-27,Regular Season
--1627739-1627884-1629060-1629636-1630543-,K. Dunn - D. Jones Jr. - R. Hachimura - D. Garland - I. Jackson,LAC,181,176,-2.3,-6.2,3.9,2026-27,Regular Season
--1627783-1627826-1629614-1630169-1630174-,P. Siakam - I. Zubac - A. Nembhard - T. Haliburton - A. Nesmith,IND,109,106,4.9,1.4,3.5,2026-27,Regular Season
--203897-1627734-1629631-1631099-1643411-,Z. LaVine - D. Sabonis - D. Hunter - K. Murray - D. Acuff Jr.,SAC,285,288,-5.8,-8.3,2.5,2026-27,Regular Season
--1626162-1627783-1627826-1629614-1630174-,K. Oubre Jr. - P. Siakam - I. Zubac - A. Nembhard - A. Nesmith,IND,238,246,1.2,0.3,0.9,2026-27,Regular Season
--203076-1629027-1641731-1642259-1642273-,A. Davis - T. Young - B. Coulibaly - A. Sarr - K. George,WAS,114,115,1.2,0.7,0.5,2026-27,Regular Season
--203944-1629008-1630549-1631165-1642856-,J. Randle - M. Porter Jr. - D. Sharpe - K. Ellis - E. Dëmin,BKN,115,118,0.4,0.1,0.4,2026-27,Regular Season
+-1629638-1629652-1630168-1630700-1643412-,N. Alexander-Walker - L. Dort - O. Okongwu - D. Daniels - K. Flemings,ATL,214,218,10.5,0.9,9.6,2026-27,Regular Season
+-1629638-1630168-1630552-1630598-1630700-,N. Alexander-Walker - O. Okongwu - J. Johnson - A. Wiggins - D. Daniels,ATL,184,183,10.2,0.9,9.4,2026-27,Regular Season
+-203932-203999-1627750-1629661-1631128-,A. Gordon - N. Jokić - J. Murray - C. Johnson - C. Braun,DEN,793,792,12.8,3.8,9.0,2026-27,Regular Season
+-203999-1627750-1629060-1629661-1631128-,N. Jokić - J. Murray - R. Hachimura - C. Johnson - C. Braun,DEN,102,102,11.6,2.7,8.9,2026-27,Regular Season
+-201572-1627742-1627884-1629060-1629636-,B. Lopez - B. Ingram - D. Jones Jr. - R. Hachimura - D. Garland,LAC,263,267,4.7,-3.7,8.4,2026-27,Regular Season
+-203944-1630530-1630549-1642874-1643414-,J. Randle - T. Murphy III - D. Sharpe - D. Wolf - M. Brown Jr.,BKN,117,118,6.7,-1.2,8.0,2026-27,Regular Season
+-1628392-1628983-1629026-1642272-1642349-,I. Hartenstein - S. Gilgeous-Alexander - K. Williams - J. McCain - A. Mitchell,OKC,176,176,9.6,1.9,7.7,2026-27,Regular Season
+-1628976-1630217-1630532-1641710-1641783-,W. Carter Jr. - D. Bane - F. Wagner - A. Black - T. da Silva,ORL,141,136,8.2,0.5,7.7,2026-27,Regular Season
+-1626181-1630171-1630188-1630581-1641824-,N. Powell - I. Okoro - J. Smith - J. Giddey - M. Buzelis,CHI,225,227,4.0,-3.7,7.7,2026-27,Regular Season
+-201142-1627832-1630578-1631095-1641708-,K. Durant - F. VanVleet - A. Sengun - J. Smith Jr. - A. Thompson,HOU,582,578,15.3,8.0,7.3,2026-27,Regular Season
+-1626162-1627783-1627826-1629614-1630174-,K. Oubre Jr. - P. Siakam - I. Zubac - A. Nembhard - A. Nesmith,IND,273,280,7.6,1.0,6.6,2026-27,Regular Season
+-1628976-1630217-1630532-1630591-1641710-,W. Carter Jr. - D. Bane - F. Wagner - J. Suggs - A. Black,ORL,155,155,6.4,0.4,6.1,2026-27,Regular Season
+-203468-1629638-1630168-1630552-1630700-,C. McCollum - N. Alexander-Walker - O. Okongwu - J. Johnson - D. Daniels,ATL,309,304,6.5,0.7,5.7,2026-27,Regular Season
+-1628976-1629048-1630217-1630532-1630591-,W. Carter Jr. - G. Bitadze - D. Bane - F. Wagner - J. Suggs,ORL,109,105,7.8,2.9,5.0,2026-27,Regular Season
+-1629630-1630166-1631321-1641739-1642270-,J. Morant - D. Avdija - S. Cissoko - T. Camara - D. Clingan,POR,105,104,3.7,-1.2,4.9,2026-27,Regular Season
+-202691-203507-1628389-1630558-1641796-,K. Thompson - G. Antetokounmpo - B. Adebayo - D. Mitchell - P. Larsson,MIA,558,530,6.7,1.9,4.8,2026-27,Regular Season
+-203944-1629008-1630549-1642874-1643414-,J. Randle - M. Porter Jr. - D. Sharpe - D. Wolf - M. Brown Jr.,BKN,240,225,3.8,0.3,3.5,2026-27,Regular Season
+-1626181-1629651-1630171-1630581-1641824-,N. Powell - N. Claxton - I. Okoro - J. Giddey - M. Buzelis,CHI,155,157,0.8,-2.4,3.3,2026-27,Regular Season
+-1627783-1627826-1629614-1630169-1630174-,P. Siakam - I. Zubac - A. Nembhard - T. Haliburton - A. Nesmith,IND,109,106,4.9,1.6,3.3,2026-27,Regular Season
+-203897-1627734-1629631-1631099-1643411-,Z. LaVine - D. Sabonis - D. Hunter - K. Murray - D. Acuff Jr.,SAC,285,288,-5.8,-8.7,2.9,2026-27,Regular Season
+-1629008-1629627-1630224-1642274-1642847-,M. Porter Jr. - Z. Williamson - J. Green - Y. Missi - J. Fears,NOP,179,176,-3.8,-6.5,2.6,2026-27,Regular Season
+-1627739-1627884-1629060-1629636-1630543-,K. Dunn - D. Jones Jr. - R. Hachimura - D. Garland - I. Jackson,LAC,181,176,-2.3,-3.9,1.6,2026-27,Regular Season
+-1628960-1629632-1629675-1631217-1641706-,G. Allen - C. White - N. Reid - M. Diabaté - B. Miller,CHA,209,204,-4.0,-5.4,1.3,2026-27,Regular Season
+-203944-1629008-1630549-1631165-1642856-,J. Randle - M. Porter Jr. - D. Sharpe - K. Ellis - E. Dëmin,BKN,115,118,0.4,-0.3,0.7,2026-27,Regular Season
+-203076-1629027-1641731-1642259-1642273-,A. Davis - T. Young - B. Coulibaly - A. Sarr - K. George,WAS,114,115,1.2,1.2,-0.0,2026-27,Regular Season
+-203497-1630163-1630183-1630228-1630245-,R. Gobert - L. Ball - J. McDaniels - J. Kuminga - A. Dosunmu,MIN,578,583,4.2,4.7,-0.5,2026-27,Regular Season
+-1631200-1641744-1642285-1642377-1642907-,K. Murray - Z. Edey - C. Spencer - J. Wells - C. Coward,MEM,139,142,5.3,5.9,-0.7,2026-27,Regular Season
+-1628368-1630170-1630577-1641705-1642264-,D. Fox - D. Vassell - J. Champagnie - V. Wembanyama - S. Castle,SAS,114,116,7.4,8.5,-1.1,2026-27,Regular Season
 -1626164-1628415-1628970-1630224-1642863-,D. Booker - D. Brooks - M. Bridges - J. Green - K. Maluach,PHX,200,196,-5.5,-4.4,-1.1,2026-27,Regular Season
--1630170-1630577-1641705-1642264-1642844-,D. Vassell - J. Champagnie - V. Wembanyama - S. Castle - D. Harper,SAS,152,145,9.1,10.5,-1.4,2026-27,Regular Season
--1628368-1630170-1630577-1641705-1642264-,D. Fox - D. Vassell - J. Champagnie - V. Wembanyama - S. Castle,SAS,114,116,7.4,9.5,-2.1,2026-27,Regular Season
--203497-1630163-1630183-1630228-1630245-,R. Gobert - L. Ball - J. McDaniels - J. Kuminga - A. Dosunmu,MIN,503,505,3.1,5.6,-2.5,2026-27,Regular Season
--1629628-1630193-1630567-1642266-1642867-,R. Barrett - I. Quickley - S. Barnes - J. Walter - C. Murray-Boyles,TOR,161,154,-5.4,-2.7,-2.7,2026-27,Regular Season
--203952-1626171-1628389-1630558-1643553-,A. Wiggins - B. Portis Jr. - B. Adebayo - D. Mitchell - R. Conwell,MIA,154,156,-4.0,-0.3,-3.7,2026-27,Regular Season
--2544-203954-1627759-1630178-1642845-,L. James - J. Embiid - J. Brown - T. Maxey - V. Edgecombe,PHI,283,285,-3.4,1.0,-4.4,2026-27,Regular Season
--203497-1630183-1630228-1630245-1630545-,R. Gobert - J. McDaniels - J. Kuminga - A. Dosunmu - T. Shannon Jr,MIN,111,112,1.3,5.7,-4.4,2026-27,Regular Season
--201572-1627884-1629060-1629622-1629636-,B. Lopez - D. Jones Jr. - R. Hachimura - M. Strus - D. Garland,LAC,123,135,-13.1,-8.5,-4.6,2026-27,Regular Season
--203897-1627734-1629631-1630173-1643411-,Z. LaVine - D. Sabonis - D. Hunter - P. Achiuwa - D. Acuff Jr.,SAC,246,255,-13.6,-8.9,-4.7,2026-27,Regular Season
--1629627-1630529-1630530-1642274-1642847-,Z. Williamson - H. Jones - T. Murphy III - Y. Missi - J. Fears,NOP,105,110,-6.0,-1.2,-4.8,2026-27,Regular Season
--1629632-1629675-1631217-1641706-1642883-,C. White - N. Reid - M. Diabaté - B. Miller - S. James,CHA,138,137,-10.9,-6.1,-4.8,2026-27,Regular Season
--203081-1630166-1631321-1641739-1642270-,D. Lillard - D. Avdija - S. Cissoko - T. Camara - D. Clingan,POR,146,145,-6.6,1.0,-7.5,2026-27,Regular Season
--1626157-1628384-1628404-1628969-1628973-,K. Towns - O. Anunoby - J. Hart - M. Bridges - J. Brunson,NYK,364,360,-7.7,1.2,-8.9,2026-27,Regular Season
--202691-203507-203952-1628389-1630558-,K. Thompson - G. Antetokounmpo - A. Wiggins - B. Adebayo - D. Mitchell,MIA,253,249,-8.1,0.9,-9.0,2026-27,Regular Season
--201572-1627739-1627884-1629060-1629636-,B. Lopez - K. Dunn - D. Jones Jr. - R. Hachimura - D. Garland,LAC,244,247,-10.8,-1.5,-9.3,2026-27,Regular Season
--201935-1628378-1628386-1630596-1631212-,J. Harden - D. Mitchell - J. Allen - E. Mobley - P. Watson,CLE,220,227,-10.8,-1.0,-9.8,2026-27,Regular Season
--2544-203484-203954-1630178-1642845-,L. James - K. Caldwell-Pope - J. Embiid - T. Maxey - V. Edgecombe,PHI,134,132,-9.2,1.1,-10.3,2026-27,Regular Season
+-1629630-1630166-1641739-1642270-1643257-,J. Morant - D. Avdija - T. Camara - D. Clingan - J. Kent,POR,114,112,-0.9,1.3,-2.2,2026-27,Regular Season
+-1629628-1630193-1630567-1642266-1642867-,R. Barrett - I. Quickley - S. Barnes - J. Walter - C. Murray-Boyles,TOR,161,154,-5.4,-3.0,-2.4,2026-27,Regular Season
+-203952-1626171-1628389-1630558-1643553-,A. Wiggins - B. Portis Jr. - B. Adebayo - D. Mitchell - R. Conwell,MIA,154,156,-4.0,-1.3,-2.7,2026-27,Regular Season
+-2544-203954-1627759-1630178-1642845-,L. James - J. Embiid - J. Brown - T. Maxey - V. Edgecombe,PHI,283,285,-3.4,0.4,-3.8,2026-27,Regular Season
+-1629627-1630529-1630530-1642274-1642847-,Z. Williamson - H. Jones - T. Murphy III - Y. Missi - J. Fears,NOP,105,110,-6.0,-1.9,-4.1,2026-27,Regular Season
+-203497-1630183-1630228-1630245-1630545-,R. Gobert - J. McDaniels - J. Kuminga - A. Dosunmu - T. Shannon Jr,MIN,111,112,1.3,5.4,-4.1,2026-27,Regular Season
+-1629632-1629675-1631217-1641706-1642883-,C. White - N. Reid - M. Diabaté - B. Miller - S. James,CHA,138,137,-10.9,-6.3,-4.6,2026-27,Regular Season
+-1626157-1628384-1628404-1628969-1628973-,K. Towns - O. Anunoby - J. Hart - M. Bridges - J. Brunson,NYK,430,425,-4.8,0.9,-5.7,2026-27,Regular Season
+-1629027-1641731-1642259-1642273-1643407-,T. Young - B. Coulibaly - A. Sarr - K. George - A. Dybantsa,WAS,111,116,-10.0,-4.1,-5.9,2026-27,Regular Season
+-201572-1627884-1629060-1629622-1629636-,B. Lopez - D. Jones Jr. - R. Hachimura - M. Strus - D. Garland,LAC,123,135,-13.1,-7.3,-5.9,2026-27,Regular Season
+-203897-1627734-1629631-1630173-1643411-,Z. LaVine - D. Sabonis - D. Hunter - P. Achiuwa - D. Acuff Jr.,SAC,341,353,-15.9,-9.3,-6.6,2026-27,Regular Season
+-203081-1630166-1631321-1641739-1642270-,D. Lillard - D. Avdija - S. Cissoko - T. Camara - D. Clingan,POR,146,145,-6.6,0.5,-7.1,2026-27,Regular Season
+-202691-203507-203952-1628389-1630558-,K. Thompson - G. Antetokounmpo - A. Wiggins - B. Adebayo - D. Mitchell,MIA,253,249,-8.1,-0.4,-7.7,2026-27,Regular Season
+-1630170-1630577-1641705-1642264-1642844-,D. Vassell - J. Champagnie - V. Wembanyama - S. Castle - D. Harper,SAS,229,225,1.7,10.2,-8.6,2026-27,Regular Season
+-201935-1628378-1628386-1630596-1631212-,J. Harden - D. Mitchell - J. Allen - E. Mobley - P. Watson,CLE,230,238,-9.7,-0.4,-9.4,2026-27,Regular Season
+-2544-203484-203954-1630178-1642845-,L. James - K. Caldwell-Pope - J. Embiid - T. Maxey - V. Edgecombe,PHI,134,132,-9.2,0.9,-10.1,2026-27,Regular Season
+-201572-1627739-1627884-1629060-1629636-,B. Lopez - K. Dunn - D. Jones Jr. - R. Hachimura - D. Garland,LAC,244,247,-10.8,0.4,-11.2,2026-27,Regular Season
 -1627741-1630171-1630188-1630581-1641824-,B. Hield - I. Okoro - J. Smith - J. Giddey - M. Buzelis,CHI,172,170,-15.5,-4.3,-11.2,2026-27,Regular Season
--1626164-1628415-1628970-1630224-1642345-,D. Booker - D. Brooks - M. Bridges - J. Green - O. Ighodaro,PHX,353,356,-17.9,-6.5,-11.4,2026-27,Regular Season
--1626181-1630188-1630581-1641824-1643410-,N. Powell - J. Smith - J. Giddey - M. Buzelis - C. Wilson,CHI,225,224,-18.4,-4.6,-13.7,2026-27,Regular Season
--1629638-1630168-1630552-1630700-1643412-,N. Alexander-Walker - O. Okongwu - J. Johnson - D. Daniels - K. Flemings,ATL,289,285,-16.7,-2.9,-13.8,2026-27,Regular Season
--203081-1630166-1630703-1641739-1642270-,D. Lillard - D. Avdija - S. Henderson - T. Camara - D. Clingan,POR,120,123,-10.6,3.2,-13.8,2026-27,Regular Season
--1628374-1629637-1641718-1642846-1643408-,L. Markkanen - J. Hayes - K. George - A. Bailey - D. Peterson,UTA,114,116,-24.0,-10.1,-13.9,2026-27,Regular Season
--1628381-1629130-1630198-1641709-1642450-,J. Collins - D. Robinson - I. Joe - A. Thompson - D. Jenkins,DET,148,149,-14.8,0.7,-15.5,2026-27,Regular Season
--201935-1628378-1628386-1631212-1642281-,J. Harden - D. Mitchell - J. Allen - P. Watson - J. Tyson,CLE,107,105,-19.8,-2.5,-17.3,2026-27,Regular Season
--1627751-1629628-1630193-1630567-1642266-,J. Poeltl - R. Barrett - I. Quickley - S. Barnes - J. Walter,TOR,113,112,-22.3,-4.9,-17.4,2026-27,Regular Season
--1627783-1627826-1629614-1630174-1643552-,P. Siakam - I. Zubac - A. Nembhard - A. Nesmith - B. Smith,IND,107,112,-20.4,-2.4,-18.0,2026-27,Regular Season
--203471-1629675-1631217-1641706-1642883-,D. Schröder - N. Reid - M. Diabaté - B. Miller - S. James,CHA,134,130,-23.4,-4.1,-19.3,2026-27,Regular Season
--203110-1629001-1629646-1641764-1642865-,D. Green - D. Melton - C. Bassey - B. Podziemski - Y. Lendeborg,GSW,117,113,-23.9,-3.0,-20.9,2026-27,Regular Season
--1628381-1629130-1630194-1630595-1641709-,J. Collins - D. Robinson - P. Reed - C. Cunningham - A. Thompson,DET,149,144,-22.0,2.6,-24.6,2026-27,Regular Season
+-1626164-1628415-1628970-1630224-1642345-,D. Booker - D. Brooks - M. Bridges - J. Green - O. Ighodaro,PHX,353,356,-17.9,-6.0,-11.9,2026-27,Regular Season
+-1628381-1629130-1630198-1641709-1642450-,J. Collins - D. Robinson - I. Joe - A. Thompson - D. Jenkins,DET,220,223,-13.1,-0.8,-12.4,2026-27,Regular Season
+-203081-1630166-1630703-1641739-1642270-,D. Lillard - D. Avdija - S. Henderson - T. Camara - D. Clingan,POR,120,123,-10.6,2.5,-13.0,2026-27,Regular Season
+-1626181-1630188-1630581-1641824-1643410-,N. Powell - J. Smith - J. Giddey - M. Buzelis - C. Wilson,CHI,225,224,-18.4,-4.7,-13.7,2026-27,Regular Season
+-1629638-1630168-1630552-1630700-1643412-,N. Alexander-Walker - O. Okongwu - J. Johnson - D. Daniels - K. Flemings,ATL,289,285,-16.7,-2.0,-14.7,2026-27,Regular Season
+-1628374-1629637-1641718-1642846-1643408-,L. Markkanen - J. Hayes - K. George - A. Bailey - D. Peterson,UTA,114,116,-24.0,-8.6,-15.4,2026-27,Regular Season
+-1627751-1629628-1630193-1630567-1642266-,J. Poeltl - R. Barrett - I. Quickley - S. Barnes - J. Walter,TOR,113,112,-22.3,-4.6,-17.7,2026-27,Regular Season
+-1627783-1627826-1629614-1630174-1643552-,P. Siakam - I. Zubac - A. Nembhard - A. Nesmith - B. Smith,IND,107,112,-20.4,-2.3,-18.0,2026-27,Regular Season
+-201935-1628378-1628386-1631212-1642281-,J. Harden - D. Mitchell - J. Allen - P. Watson - J. Tyson,CLE,107,105,-19.8,-1.8,-18.0,2026-27,Regular Season
+-203471-1629675-1631217-1641706-1642883-,D. Schröder - N. Reid - M. Diabaté - B. Miller - S. James,CHA,134,130,-23.4,-3.5,-19.9,2026-27,Regular Season
+-203110-1629001-1629646-1641764-1642865-,D. Green - D. Melton - C. Bassey - B. Podziemski - Y. Lendeborg,GSW,117,113,-23.9,-2.3,-21.6,2026-27,Regular Season
+-1628381-1629130-1630194-1630595-1641709-,J. Collins - D. Robinson - P. Reed - C. Cunningham - A. Thompson,DET,149,144,-22.0,2.4,-24.5,2026-27,Regular Season
